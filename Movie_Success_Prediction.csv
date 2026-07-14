@@ -1,0 +1,1001 @@
+Movie_ID,Title,Genre,Budget_Million_USD,Runtime_Minutes,Cast_Popularity,Director_Popularity,Release_Year,Audience_Rating,Critic_Rating,Marketing_Million_USD,Production_Company,Language,Country,Screens,Sequel,Franchise,Holiday_Release,Streaming_Hype,Revenue_Million_USD,Profit_Million_USD,ROI_Percent,Success
+1,Movie_1,Comedy,298,125,70,90,2015,8.1,53.3,84,Warner Bros,Spanish,USA,3557,1,0,0,37,643.17,261.17,68.37,Successful
+2,Movie_2,Romance,164,162,66,51,2017,5.1,47.8,64,Disney,Hindi,USA,2224,1,0,1,56,586.38,358.38,157.18,Not Successful
+3,Movie_3,Horror,14,178,49,71,2024,8.9,95.9,29,Universal,Korean,Pakistan,2372,1,1,0,54,477.27,434.27,1009.93,Successful
+4,Movie_4,Adventure,275,125,93,85,2019,8.1,54.1,36,Warner Bros,English,UK,3612,0,0,1,57,599.25,288.25,92.68,Successful
+5,Movie_5,Horror,50,175,87,97,2010,4.9,82.9,117,Disney,Urdu,Canada,2181,1,1,0,74,725.24,558.24,334.28,Not Successful
+6,Movie_6,Comedy,171,115,87,38,2020,5.1,63.0,72,Warner Bros,Spanish,Canada,874,1,1,1,85,611.4,368.4,151.6,Not Successful
+7,Movie_7,Horror,20,110,83,59,2015,5.5,82.6,104,Universal,Urdu,South Korea,1238,0,0,1,94,493.19,369.19,297.73,Not Successful
+8,Movie_8,Comedy,173,188,48,67,2007,8.1,64.5,56,Lionsgate,English,Canada,2388,0,0,1,27,420.91,191.91,83.8,Successful
+9,Movie_9,Romance,276,138,95,37,2019,9.0,75.1,43,Netflix Studios,Korean,UK,4168,1,0,0,82,735.67,416.67,130.62,Successful
+10,Movie_10,Sci-Fi,191,137,68,82,2019,7.6,84.3,11,Sony,French,South Korea,3530,0,1,1,58,567.33,365.33,180.86,Successful
+11,Movie_11,Sci-Fi,244,111,84,57,2022,7.1,64.8,16,Warner Bros,French,India,3935,0,1,1,70,556.82,296.82,114.16,Successful
+12,Movie_12,Adventure,284,113,82,43,2015,6.2,61.5,94,Netflix Studios,English,UK,2922,0,1,0,73,755.54,377.54,99.88,Not Successful
+13,Movie_13,Animation,121,169,89,39,2002,5.1,62.6,35,Netflix Studios,Spanish,South Korea,3250,0,0,0,83,398.33,242.33,155.34,Not Successful
+14,Movie_14,Animation,237,132,78,78,2020,7.6,49.5,109,Paramount,English,South Korea,900,1,1,1,41,720.77,374.77,108.32,Successful
+15,Movie_15,Animation,155,126,95,53,2020,5.7,72.8,16,Lionsgate,English,India,2020,1,0,0,88,553.64,382.64,223.77,Not Successful
+16,Movie_16,Drama,154,142,92,41,2007,7.0,79.3,86,Paramount,Hindi,UK,3256,0,1,0,73,613.1,373.1,155.46,Successful
+17,Movie_17,Drama,33,150,71,97,2007,7.2,82.6,20,Lionsgate,Hindi,Pakistan,1170,1,1,1,42,694.68,641.68,1210.72,Successful
+18,Movie_18,Sci-Fi,190,152,90,54,2018,6.4,91.0,23,Sony,Spanish,India,1563,1,0,1,44,595.32,382.32,179.49,Not Successful
+19,Movie_19,Animation,195,120,94,70,2004,8.2,61.6,39,Netflix Studios,Korean,South Korea,3378,0,1,1,34,783.65,549.65,234.89,Successful
+20,Movie_20,Horror,217,104,98,70,2002,9.0,45.8,82,Netflix Studios,Hindi,India,3727,0,1,1,25,517.84,218.84,73.19,Successful
+21,Movie_21,Horror,44,126,81,75,2026,5.6,60.8,108,Disney,French,Canada,1927,0,1,0,23,600.4,448.4,295.0,Not Successful
+22,Movie_22,Comedy,246,134,77,65,2013,7.5,82.4,20,Netflix Studios,Hindi,Canada,2345,0,0,1,96,535.72,269.72,101.4,Successful
+23,Movie_23,Adventure,30,119,67,86,2000,6.8,67.2,21,Lionsgate,Korean,USA,1682,1,0,1,26,627.68,576.68,1130.75,Successful
+24,Movie_24,Adventure,247,96,89,36,2001,8.0,46.1,48,Disney,Spanish,USA,3395,0,1,0,75,754.63,459.63,155.81,Successful
+25,Movie_25,Sci-Fi,50,109,97,58,2010,5.1,58.0,68,Netflix Studios,Korean,Canada,4609,0,1,1,49,438.93,320.93,271.97,Not Successful
+26,Movie_26,Comedy,184,92,84,52,2008,5.0,61.8,110,Warner Bros,Korean,India,1010,0,0,1,46,592.2,298.2,101.43,Not Successful
+27,Movie_27,Horror,178,119,84,85,2026,7.9,90.9,55,Warner Bros,Korean,USA,4030,1,0,1,72,839.46,606.46,260.28,Successful
+28,Movie_28,Sci-Fi,87,179,82,38,2024,7.1,93.4,109,Warner Bros,Korean,Canada,806,0,1,1,74,502.61,306.61,156.43,Successful
+29,Movie_29,Thriller,42,186,57,51,2026,9.4,92.9,85,Paramount,Spanish,Pakistan,2493,0,0,0,83,509.36,382.36,301.07,Successful
+30,Movie_30,Comedy,161,177,72,86,2017,4.6,75.0,103,Netflix Studios,Urdu,Pakistan,4421,1,1,1,53,707.46,443.46,167.98,Not Successful
+31,Movie_31,Horror,19,138,70,81,2012,7.5,79.1,115,Warner Bros,French,India,2520,0,0,0,79,554.62,420.62,313.9,Successful
+32,Movie_32,Romance,288,140,99,72,2003,7.8,66.7,42,Netflix Studios,Spanish,Pakistan,4695,1,1,0,33,707.55,377.55,114.41,Successful
+33,Movie_33,Animation,147,136,87,64,2000,4.9,71.4,115,Warner Bros,Hindi,India,1860,0,1,1,40,703.21,441.21,168.4,Not Successful
+34,Movie_34,Animation,88,146,100,62,2020,7.8,72.5,73,Netflix Studios,Korean,Canada,4570,0,1,1,26,515.26,354.26,220.04,Successful
+35,Movie_35,Adventure,242,114,92,60,2018,7.6,59.5,96,Lionsgate,Spanish,South Korea,4858,1,0,1,69,550.76,212.76,62.95,Successful
+36,Movie_36,Thriller,66,128,48,92,2012,8.5,70.3,20,Lionsgate,Korean,India,4580,1,1,1,79,529.47,443.47,515.66,Successful
+37,Movie_37,Romance,282,190,91,61,2005,8.1,42.5,46,Disney,Hindi,Pakistan,3499,0,0,0,83,600.28,272.28,83.01,Successful
+38,Movie_38,Drama,238,141,55,41,2023,5.0,53.2,87,Paramount,Urdu,USA,4438,1,0,0,44,527.12,202.12,62.19,Not Successful
+39,Movie_39,Sci-Fi,183,161,60,45,2004,6.2,79.2,6,Universal,French,Pakistan,981,1,0,1,58,387.14,198.14,104.84,Not Successful
+40,Movie_40,Horror,262,184,50,84,2026,7.3,72.4,10,Universal,Hindi,Pakistan,4728,1,1,1,27,661.53,389.53,143.21,Successful
+41,Movie_41,Adventure,53,89,68,66,2007,9.0,93.0,8,Universal,French,South Korea,934,0,1,1,49,619.34,558.34,915.31,Successful
+42,Movie_42,Comedy,162,149,63,79,2026,7.6,42.6,35,Universal,Urdu,Canada,3782,0,1,0,85,739.73,542.73,275.5,Successful
+43,Movie_43,Sci-Fi,173,134,65,82,2003,7.0,79.4,66,Universal,French,South Korea,4313,0,1,0,30,709.56,470.56,196.89,Successful
+44,Movie_44,Action,108,107,94,98,2023,8.3,65.7,11,Paramount,Urdu,Canada,2995,1,0,1,36,492.26,373.26,313.66,Successful
+45,Movie_45,Adventure,160,116,53,45,2022,8.4,42.2,118,Sony,Hindi,Canada,2147,0,1,0,74,566.35,288.35,103.72,Successful
+46,Movie_46,Romance,278,175,87,39,2007,8.0,84.6,8,Sony,Hindi,UK,2004,0,0,0,33,444.53,158.53,55.43,Not Successful
+47,Movie_47,Romance,290,84,45,86,2000,5.0,57.7,51,Disney,Korean,Pakistan,2763,1,0,0,74,555.98,214.98,63.04,Not Successful
+48,Movie_48,Horror,177,183,79,65,2000,6.1,86.6,108,Lionsgate,English,India,2239,0,1,1,32,584.76,299.76,105.18,Not Successful
+49,Movie_49,Drama,152,81,69,89,2016,5.0,52.1,115,Paramount,Spanish,USA,1786,0,0,1,41,450.19,183.19,68.61,Not Successful
+50,Movie_50,Comedy,233,127,67,77,2009,9.4,81.6,22,Warner Bros,Spanish,South Korea,4936,1,0,1,24,653.99,398.99,156.47,Successful
+51,Movie_51,Adventure,242,159,53,46,2001,7.3,59.3,83,Netflix Studios,Urdu,Canada,3784,0,1,0,41,629.78,304.78,93.78,Successful
+52,Movie_52,Horror,294,108,96,90,2022,5.7,80.9,99,Lionsgate,Hindi,Canada,2463,1,1,1,57,671.61,278.61,70.89,Not Successful
+53,Movie_53,Sci-Fi,266,170,88,64,2006,7.9,87.3,113,Netflix Studios,English,South Korea,508,0,1,0,93,526.4,147.4,38.89,Not Successful
+54,Movie_54,Comedy,96,137,61,98,2024,8.3,58.7,71,Disney,Hindi,South Korea,3962,1,1,0,48,615.64,448.64,268.65,Successful
+55,Movie_55,Animation,179,111,59,42,2024,7.6,60.0,87,Paramount,Korean,USA,1210,1,0,1,37,488.19,222.19,83.53,Successful
+56,Movie_56,Animation,166,166,91,36,2000,7.0,72.6,107,Disney,Hindi,South Korea,3260,1,0,1,31,754.27,481.27,176.29,Successful
+57,Movie_57,Animation,96,117,71,63,2010,8.2,64.2,46,Paramount,Hindi,Pakistan,4288,1,0,0,54,685.82,543.82,382.97,Successful
+58,Movie_58,Action,187,119,59,60,2015,6.7,84.0,100,Disney,Urdu,India,4337,1,1,0,64,503.48,216.48,75.43,Successful
+59,Movie_59,Adventure,214,189,89,60,2006,8.9,64.1,106,Netflix Studios,French,USA,1802,1,0,1,92,538.15,218.15,68.17,Successful
+60,Movie_60,Animation,130,158,76,51,2017,8.3,71.4,22,Lionsgate,Urdu,Canada,584,1,1,1,89,516.25,364.25,239.64,Successful
+61,Movie_61,Drama,246,104,91,85,2025,9.1,57.3,18,Sony,English,India,2412,1,1,1,53,692.09,428.09,162.16,Successful
+62,Movie_62,Thriller,278,92,75,42,2010,5.1,93.2,49,Disney,English,USA,3646,0,1,0,40,715.34,388.34,118.76,Not Successful
+63,Movie_63,Adventure,138,156,99,83,2011,8.1,85.4,36,Disney,Korean,India,1477,0,1,0,88,517.23,343.23,197.26,Successful
+64,Movie_64,Romance,283,128,54,43,2009,6.3,49.4,69,Universal,Hindi,Canada,3000,1,0,0,93,616.72,264.72,75.2,Not Successful
+65,Movie_65,Animation,21,98,62,66,2023,5.8,66.5,64,Warner Bros,Korean,Pakistan,1829,0,1,1,85,600.02,515.02,605.91,Not Successful
+66,Movie_66,Romance,142,145,89,41,2025,5.7,44.1,64,Lionsgate,English,USA,1183,1,0,1,43,387.05,181.05,87.89,Not Successful
+67,Movie_67,Thriller,91,111,60,40,2016,7.9,40.8,103,Paramount,Hindi,UK,3406,1,0,1,77,445.81,251.81,129.8,Successful
+68,Movie_68,Adventure,183,128,93,85,2008,6.7,60.4,88,Sony,Urdu,USA,526,0,1,1,88,512.19,241.19,89.0,Successful
+69,Movie_69,Animation,214,121,96,65,2003,6.4,77.1,25,Paramount,Korean,South Korea,596,1,0,1,82,762.61,523.61,219.08,Not Successful
+70,Movie_70,Drama,16,151,64,57,2026,4.6,79.3,38,Universal,Urdu,USA,575,0,1,1,73,375.49,321.49,595.35,Not Successful
+71,Movie_71,Adventure,293,184,76,90,2002,6.4,71.1,43,Netflix Studios,Korean,South Korea,4552,1,0,0,60,695.68,359.68,107.05,Not Successful
+72,Movie_72,Adventure,80,125,74,35,2019,8.9,69.3,117,Lionsgate,Spanish,Pakistan,1672,1,0,1,82,589.42,392.42,199.2,Successful
+73,Movie_73,Drama,264,136,58,98,2010,9.4,50.3,45,Warner Bros,Hindi,Pakistan,4882,1,0,0,66,882.2,573.2,185.5,Successful
+74,Movie_74,Action,160,174,97,100,2013,4.8,59.6,59,Netflix Studios,Spanish,South Korea,4199,1,1,1,69,597.35,378.35,172.76,Not Successful
+75,Movie_75,Romance,81,140,94,84,2020,8.0,56.2,109,Disney,Korean,USA,2721,0,1,1,50,551.25,361.25,190.13,Successful
+76,Movie_76,Horror,114,86,89,37,2006,8.5,42.0,116,Sony,Urdu,USA,4220,1,1,0,97,849.43,619.43,269.32,Successful
+77,Movie_77,Thriller,81,174,85,51,2011,8.6,60.8,115,Warner Bros,Urdu,USA,2749,1,0,1,20,530.04,334.04,170.43,Successful
+78,Movie_78,Romance,242,142,55,82,2025,7.7,52.9,25,Warner Bros,English,Pakistan,959,0,1,0,29,612.09,345.09,129.25,Successful
+79,Movie_79,Action,195,167,98,49,2007,7.7,84.9,84,Lionsgate,Spanish,Canada,4606,1,1,1,40,887.01,608.01,217.92,Successful
+80,Movie_80,Thriller,154,121,92,66,2010,9.2,54.4,65,Lionsgate,Spanish,South Korea,3756,1,1,0,28,635.56,416.56,190.21,Successful
+81,Movie_81,Comedy,246,145,61,66,2006,6.3,51.9,25,Disney,Korean,Canada,3478,1,0,1,38,462.48,191.48,70.66,Not Successful
+82,Movie_82,Sci-Fi,82,156,97,38,2003,6.5,44.5,25,Warner Bros,French,Pakistan,3626,1,0,0,31,561.01,454.01,424.31,Successful
+83,Movie_83,Animation,77,80,67,80,2002,7.1,66.9,34,Netflix Studios,Korean,India,3869,1,0,1,49,704.2,593.2,534.41,Successful
+84,Movie_84,Thriller,24,116,59,63,2013,7.1,85.2,91,Paramount,Urdu,India,3191,0,0,1,78,624.06,509.06,442.66,Successful
+85,Movie_85,Romance,137,156,48,69,2007,7.6,46.6,24,Universal,Spanish,UK,1372,0,1,0,54,419.9,258.9,160.81,Successful
+86,Movie_86,Romance,281,178,56,97,2002,6.0,51.9,72,Warner Bros,Spanish,South Korea,1706,1,0,1,67,756.86,403.86,114.41,Not Successful
+87,Movie_87,Horror,71,149,53,61,2014,6.8,95.7,107,Lionsgate,Urdu,USA,1931,1,1,0,80,498.1,320.1,179.83,Successful
+88,Movie_88,Sci-Fi,189,94,81,46,2005,7.5,67.4,80,Lionsgate,French,UK,1926,1,1,0,65,771.53,502.53,186.81,Successful
+89,Movie_89,Drama,25,98,67,44,2003,8.7,83.4,18,Paramount,Korean,Pakistan,2317,0,1,0,42,559.65,516.65,1201.51,Successful
+90,Movie_90,Romance,246,106,62,44,2016,7.5,95.5,108,Universal,English,UK,4201,0,0,1,21,653.13,299.13,84.5,Successful
+91,Movie_91,Adventure,100,172,56,78,2001,5.7,94.7,13,Paramount,English,USA,3934,0,1,1,33,442.42,329.42,291.52,Not Successful
+92,Movie_92,Romance,133,104,51,50,2019,7.2,83.1,28,Lionsgate,Korean,UK,4754,1,0,0,72,467.47,306.47,190.35,Successful
+93,Movie_93,Adventure,85,104,98,94,2016,9.3,95.3,89,Warner Bros,Hindi,Pakistan,1385,0,1,0,52,642.9,468.9,269.48,Successful
+94,Movie_94,Horror,47,82,40,46,2000,8.6,68.8,21,Warner Bros,French,USA,2925,0,0,0,35,496.35,428.35,629.93,Successful
+95,Movie_95,Sci-Fi,52,96,98,46,2020,6.7,67.8,113,Lionsgate,Korean,Canada,1692,0,0,0,50,524.6,359.6,217.94,Successful
+96,Movie_96,Comedy,247,140,71,70,2001,9.2,74.3,93,Lionsgate,Hindi,India,3758,1,1,0,75,939.53,599.53,176.33,Successful
+97,Movie_97,Animation,234,142,69,87,2005,6.0,50.9,72,Lionsgate,Hindi,UK,2284,1,1,0,85,737.76,431.76,141.1,Not Successful
+98,Movie_98,Sci-Fi,195,121,51,54,2018,7.7,79.8,110,Sony,English,India,3664,0,0,0,37,479.86,174.86,57.33,Successful
+99,Movie_99,Comedy,69,159,98,50,2024,8.0,84.1,48,Paramount,Korean,Pakistan,3667,0,0,0,37,723.76,606.76,518.6,Successful
+100,Movie_100,Thriller,131,187,92,59,2022,9.0,95.7,73,Universal,English,India,1693,1,1,0,22,709.25,505.25,247.67,Successful
+101,Movie_101,Adventure,189,180,46,53,2004,5.5,54.0,16,Paramount,Spanish,Canada,2501,0,1,0,22,505.94,300.94,146.8,Not Successful
+102,Movie_102,Sci-Fi,139,180,78,71,2011,5.9,57.4,13,Lionsgate,Urdu,South Korea,4455,0,1,1,28,629.49,477.49,314.14,Not Successful
+103,Movie_103,Comedy,262,130,89,84,2003,6.4,97.7,63,Lionsgate,Urdu,Canada,1522,1,1,1,47,749.96,424.96,130.76,Not Successful
+104,Movie_104,Animation,37,84,58,76,2025,7.8,65.6,53,Warner Bros,Korean,Pakistan,4351,0,1,1,47,705.65,615.65,684.06,Successful
+105,Movie_105,Comedy,36,142,88,98,2023,7.3,63.2,8,Netflix Studios,English,UK,2640,1,0,1,87,520.4,476.4,1082.73,Successful
+106,Movie_106,Horror,244,175,44,48,2000,9.2,72.6,81,Universal,Korean,Canada,1062,0,0,1,98,478.43,153.43,47.21,Not Successful
+107,Movie_107,Comedy,211,133,70,53,2003,8.6,86.0,97,Warner Bros,French,Pakistan,2289,1,1,1,88,762.06,454.06,147.42,Successful
+108,Movie_108,Adventure,60,187,55,53,2018,9.2,69.5,18,Lionsgate,Urdu,Canada,3477,0,0,1,39,549.41,471.41,604.37,Successful
+109,Movie_109,Animation,300,127,87,77,2010,6.4,96.3,53,Warner Bros,English,India,827,0,0,0,93,514.76,161.76,45.82,Not Successful
+110,Movie_110,Thriller,149,179,84,79,2018,6.9,42.0,72,Warner Bros,English,Pakistan,852,0,1,1,69,750.11,529.11,239.42,Successful
+111,Movie_111,Adventure,187,111,52,89,2021,9.1,88.3,116,Lionsgate,Spanish,Canada,1158,0,0,0,79,487.86,184.86,61.01,Successful
+112,Movie_112,Drama,153,140,53,98,2014,7.0,59.1,71,Sony,Hindi,India,2325,0,1,0,34,415.77,191.77,85.61,Successful
+113,Movie_113,Comedy,49,129,48,47,2007,4.8,91.2,41,Warner Bros,Urdu,UK,3784,0,0,1,66,434.72,344.72,383.02,Not Successful
+114,Movie_114,Romance,82,124,56,89,2006,8.8,51.5,38,Warner Bros,Spanish,South Korea,3889,1,1,0,55,483.39,363.39,302.82,Successful
+115,Movie_115,Drama,154,151,62,92,2009,8.3,49.0,52,Sony,Korean,Canada,4628,0,0,1,74,647.44,441.44,214.29,Successful
+116,Movie_116,Romance,231,97,54,87,2012,9.1,61.5,90,Lionsgate,Spanish,Pakistan,3813,0,1,0,47,737.58,416.58,129.78,Successful
+117,Movie_117,Drama,107,92,51,81,2010,5.2,83.7,115,Disney,Urdu,South Korea,2488,1,1,0,69,704.51,482.51,217.35,Not Successful
+118,Movie_118,Drama,63,107,66,46,2001,5.0,95.0,100,Universal,Spanish,South Korea,4559,1,0,1,51,437.23,274.23,168.24,Not Successful
+119,Movie_119,Action,229,80,46,40,2015,7.5,91.5,119,Warner Bros,Urdu,Pakistan,622,1,0,1,50,589.13,241.13,69.29,Successful
+120,Movie_120,Sci-Fi,280,89,63,74,2006,6.3,69.7,105,Disney,Spanish,Pakistan,4298,0,0,0,83,507.39,122.39,31.79,Not Successful
+121,Movie_121,Adventure,163,100,47,100,2014,5.4,44.4,38,Netflix Studios,English,UK,4207,0,0,0,31,544.3,343.3,170.8,Not Successful
+122,Movie_122,Drama,129,122,93,56,2003,8.3,68.0,110,Disney,Spanish,UK,4774,0,0,0,85,724.31,485.31,203.06,Successful
+123,Movie_123,Drama,285,121,72,95,2026,6.4,96.5,23,Lionsgate,Urdu,USA,1573,0,0,1,88,679.1,371.1,120.49,Not Successful
+124,Movie_124,Action,86,93,82,69,2018,8.5,78.2,114,Universal,Urdu,Pakistan,3963,1,0,0,98,802.24,602.24,301.12,Successful
+125,Movie_125,Romance,116,110,41,65,2006,5.3,55.2,118,Sony,Korean,Pakistan,4671,0,0,1,97,716.31,482.31,206.12,Not Successful
+126,Movie_126,Romance,36,173,46,79,2010,8.0,48.8,52,Paramount,Korean,Canada,636,1,1,0,45,617.76,529.76,602.0,Successful
+127,Movie_127,Adventure,40,90,56,46,2017,7.5,92.4,92,Paramount,French,UK,4594,0,0,0,99,754.77,622.77,471.8,Successful
+128,Movie_128,Drama,121,114,63,36,2022,8.1,64.1,105,Netflix Studios,Urdu,Pakistan,2845,1,1,0,41,517.78,291.78,129.11,Successful
+129,Movie_129,Drama,274,119,78,38,2012,8.5,66.7,35,Paramount,French,South Korea,1481,1,1,1,93,671.12,362.12,117.19,Successful
+130,Movie_130,Action,242,105,72,36,2012,6.8,73.4,57,Disney,Korean,Canada,3467,0,0,1,24,675.72,376.72,125.99,Successful
+131,Movie_131,Animation,76,140,84,54,2009,5.6,63.5,31,Disney,Urdu,USA,3438,1,0,1,25,600.2,493.2,460.93,Not Successful
+132,Movie_132,Sci-Fi,294,131,80,64,2002,4.8,57.5,56,Universal,Korean,USA,4653,0,1,1,30,671.53,321.53,91.87,Not Successful
+133,Movie_133,Action,199,98,57,65,2014,9.2,84.7,11,Disney,Urdu,India,658,0,0,1,40,620.36,410.36,195.41,Successful
+134,Movie_134,Animation,153,160,47,94,2026,7.7,69.7,39,Paramount,English,Canada,3736,0,1,1,68,524.57,332.57,173.21,Successful
+135,Movie_135,Horror,222,151,71,75,2009,7.0,40.8,71,Universal,Korean,South Korea,4280,1,0,1,85,658.85,365.85,124.86,Successful
+136,Movie_136,Adventure,18,102,96,45,2021,8.8,70.9,31,Warner Bros,Urdu,Canada,500,0,1,0,37,595.43,546.43,1115.16,Successful
+137,Movie_137,Thriller,204,163,78,55,2020,8.7,49.0,17,Warner Bros,Hindi,India,1373,1,0,1,28,490.28,269.28,121.85,Successful
+138,Movie_138,Action,222,117,86,79,2003,6.9,49.6,44,Paramount,Urdu,Pakistan,2659,1,1,1,93,636.59,370.59,139.32,Successful
+139,Movie_139,Thriller,272,131,69,70,2016,4.7,78.6,11,Paramount,English,UK,2340,1,0,1,21,614.65,331.65,117.19,Not Successful
+140,Movie_140,Action,243,87,67,45,2000,5.9,88.2,7,Sony,French,USA,1633,1,0,0,93,666.63,416.63,166.65,Not Successful
+141,Movie_141,Horror,79,167,47,54,2007,8.0,65.8,71,Sony,English,South Korea,1285,0,0,1,27,419.07,269.07,179.38,Successful
+142,Movie_142,Action,45,97,50,74,2002,7.2,44.1,29,Lionsgate,English,South Korea,1410,1,1,1,56,610.7,536.7,725.27,Successful
+143,Movie_143,Sci-Fi,268,120,62,78,2005,5.1,48.2,49,Universal,Hindi,Canada,3973,1,0,1,48,733.16,416.16,131.28,Not Successful
+144,Movie_144,Horror,56,118,60,87,2016,8.6,79.0,88,Paramount,French,Canada,4176,1,0,0,55,487.21,343.21,238.34,Successful
+145,Movie_145,Adventure,100,170,46,51,2006,9.1,73.6,104,Disney,Hindi,Canada,3642,0,0,1,92,612.89,408.89,200.44,Successful
+146,Movie_146,Adventure,77,83,91,63,2009,4.7,57.6,35,Universal,Urdu,USA,2396,0,1,1,95,446.17,334.17,298.37,Not Successful
+147,Movie_147,Horror,151,130,43,94,2024,6.0,62.5,98,Sony,English,USA,3863,0,1,1,96,653.53,404.53,162.46,Not Successful
+148,Movie_148,Adventure,280,109,94,100,2024,4.6,82.5,42,Universal,French,India,1013,0,0,0,44,525.54,203.54,63.21,Not Successful
+149,Movie_149,Comedy,67,190,79,35,2002,7.3,56.5,99,Netflix Studios,Hindi,South Korea,1996,1,0,1,84,544.28,378.28,227.88,Successful
+150,Movie_150,Adventure,75,156,91,62,2009,8.9,51.9,73,Sony,Urdu,India,3919,0,1,0,80,517.31,369.31,249.53,Successful
+151,Movie_151,Thriller,101,159,85,50,2009,7.3,58.2,6,Warner Bros,Spanish,India,782,0,1,0,96,517.67,410.67,383.8,Successful
+152,Movie_152,Horror,212,98,57,96,2017,9.3,40.4,77,Netflix Studios,Hindi,USA,3021,1,1,0,50,600.04,311.04,107.63,Successful
+153,Movie_153,Drama,134,148,84,67,2009,8.1,40.1,101,Sony,Urdu,Canada,2492,1,1,1,31,651.38,416.38,177.18,Successful
+154,Movie_154,Adventure,135,147,56,56,2010,7.0,74.2,59,Netflix Studios,Spanish,India,1841,0,1,0,88,670.44,476.44,245.59,Successful
+155,Movie_155,Animation,80,117,86,37,2003,6.9,44.3,117,Paramount,Urdu,South Korea,1476,0,0,0,73,465.86,268.86,136.48,Successful
+156,Movie_156,Thriller,192,151,74,99,2010,9.4,78.3,96,Sony,Spanish,Canada,765,0,1,1,96,832.36,544.36,189.01,Successful
+157,Movie_157,Thriller,17,171,96,37,2021,8.0,45.3,116,Lionsgate,French,South Korea,2021,0,1,0,67,463.93,330.93,248.82,Successful
+158,Movie_158,Comedy,162,91,59,86,2026,7.5,61.1,112,Netflix Studios,French,South Korea,1535,1,1,1,70,614.32,340.32,124.2,Successful
+159,Movie_159,Romance,20,123,44,44,2024,5.6,46.8,62,Sony,Korean,Canada,3616,0,1,1,28,396.7,314.7,383.78,Not Successful
+160,Movie_160,Action,98,170,100,94,2023,5.6,98.0,68,Netflix Studios,Hindi,USA,1170,1,1,1,87,725.9,559.9,337.29,Not Successful
+161,Movie_161,Comedy,16,106,40,76,2002,5.6,75.8,12,Universal,French,UK,2241,1,1,0,76,490.07,462.07,1650.25,Not Successful
+162,Movie_162,Drama,52,167,48,86,2006,7.4,91.4,17,Lionsgate,French,Pakistan,3155,0,1,0,59,550.05,481.05,697.17,Successful
+163,Movie_163,Action,83,99,86,95,2025,7.3,90.9,36,Universal,Urdu,UK,530,0,0,1,80,565.17,446.17,374.93,Successful
+164,Movie_164,Thriller,73,149,94,52,2015,5.8,47.8,35,Warner Bros,Urdu,South Korea,976,0,1,0,74,542.45,434.45,402.27,Not Successful
+165,Movie_165,Comedy,48,121,45,62,2023,5.4,95.0,40,Disney,Urdu,UK,1617,1,1,0,26,493.74,405.74,461.07,Not Successful
+166,Movie_166,Action,20,137,64,76,2002,5.7,95.6,115,Warner Bros,Urdu,UK,3262,1,0,1,35,589.52,454.52,336.68,Not Successful
+167,Movie_167,Action,202,81,83,59,2005,8.7,97.0,88,Disney,Spanish,India,2343,0,0,0,74,835.11,545.11,187.97,Successful
+168,Movie_168,Thriller,103,107,55,45,2014,6.9,80.3,83,Warner Bros,Hindi,UK,4622,0,1,0,42,659.21,473.21,254.41,Successful
+169,Movie_169,Horror,229,162,74,40,2003,8.2,93.6,36,Warner Bros,English,USA,2906,1,1,1,34,604.1,339.1,127.96,Successful
+170,Movie_170,Adventure,272,89,40,41,2011,8.3,76.6,37,Sony,Urdu,Pakistan,827,0,1,1,43,398.0,89.0,28.8,Not Successful
+171,Movie_171,Comedy,151,155,43,42,2014,6.1,73.7,116,Universal,Hindi,USA,2274,0,0,1,41,485.22,218.22,81.73,Not Successful
+172,Movie_172,Drama,77,164,62,96,2013,5.3,52.1,24,Disney,Korean,USA,2251,1,1,0,72,492.54,391.54,387.66,Not Successful
+173,Movie_173,Adventure,221,106,63,51,2005,6.9,90.5,31,Warner Bros,Spanish,India,2553,1,1,1,66,670.58,418.58,166.1,Successful
+174,Movie_174,Romance,248,160,48,43,2008,6.3,51.9,62,Paramount,Korean,South Korea,2986,0,1,0,98,641.26,331.26,106.86,Not Successful
+175,Movie_175,Drama,109,136,80,74,2018,9.2,96.5,7,Warner Bros,Spanish,Canada,1155,0,0,1,21,612.28,496.28,427.83,Successful
+176,Movie_176,Action,90,88,61,76,2026,5.6,43.2,17,Lionsgate,French,USA,3621,0,1,0,97,497.09,390.09,364.57,Not Successful
+177,Movie_177,Adventure,213,85,62,89,2010,6.6,55.4,37,Universal,Korean,UK,4632,1,0,1,24,526.89,276.89,110.76,Successful
+178,Movie_178,Thriller,257,155,42,76,2004,4.8,88.8,19,Lionsgate,Korean,Pakistan,1286,0,0,0,100,506.78,230.78,83.62,Not Successful
+179,Movie_179,Action,282,140,46,49,2008,9.0,90.4,20,Universal,Korean,Pakistan,1340,0,1,1,26,445.99,143.99,47.68,Not Successful
+180,Movie_180,Animation,277,163,98,53,2015,8.8,55.6,66,Warner Bros,English,USA,2286,0,0,0,100,637.3,294.3,85.8,Successful
+181,Movie_181,Romance,184,126,49,89,2019,6.2,76.5,31,Warner Bros,French,India,1200,1,1,0,47,407.27,192.27,89.43,Not Successful
+182,Movie_182,Adventure,97,80,92,51,2006,5.5,83.9,44,Universal,English,South Korea,1721,1,1,1,64,524.72,383.72,272.14,Not Successful
+183,Movie_183,Thriller,226,153,100,68,2014,5.4,49.9,55,Sony,Hindi,India,2162,0,1,0,45,734.39,453.39,161.35,Not Successful
+184,Movie_184,Romance,118,101,79,98,2022,7.4,85.9,81,Warner Bros,French,India,1522,0,1,1,41,509.15,310.15,155.85,Successful
+185,Movie_185,Horror,16,128,68,56,2023,7.3,55.7,68,Universal,Spanish,UK,516,0,0,1,34,354.02,270.02,321.45,Successful
+186,Movie_186,Action,208,125,84,81,2006,9.0,52.1,43,Paramount,Korean,Canada,2581,1,0,0,94,543.88,292.88,116.69,Successful
+187,Movie_187,Animation,139,169,51,43,2007,7.3,72.9,38,Universal,Urdu,UK,3746,1,0,0,51,418.07,241.07,136.2,Successful
+188,Movie_188,Action,74,183,54,48,2019,6.1,94.7,47,Lionsgate,Urdu,UK,3285,1,0,0,21,371.08,250.08,206.68,Not Successful
+189,Movie_189,Action,293,178,97,94,2001,6.8,87.5,27,Netflix Studios,Spanish,India,2101,1,1,0,21,826.89,506.89,158.4,Successful
+190,Movie_190,Sci-Fi,151,177,89,73,2024,6.3,71.5,30,Universal,French,UK,1584,1,1,0,25,489.15,308.15,170.25,Not Successful
+191,Movie_191,Adventure,231,106,55,84,2011,7.6,72.0,71,Disney,Hindi,UK,3995,0,1,1,85,595.7,293.7,97.25,Successful
+192,Movie_192,Action,236,115,60,56,2014,8.2,70.7,76,Disney,Spanish,Pakistan,742,1,0,1,20,661.85,349.85,112.13,Successful
+193,Movie_193,Adventure,94,116,79,100,2009,4.6,67.1,35,Lionsgate,Hindi,South Korea,4685,0,1,0,28,486.28,357.28,276.96,Not Successful
+194,Movie_194,Action,50,137,77,37,2009,8.0,65.1,26,Disney,Korean,Pakistan,4517,1,0,0,55,701.46,625.46,822.97,Successful
+195,Movie_195,Romance,222,134,55,46,2002,8.1,77.0,10,Disney,Urdu,India,1818,0,1,0,92,524.01,292.01,125.87,Successful
+196,Movie_196,Sci-Fi,263,164,56,41,2020,7.7,46.0,80,Universal,Urdu,USA,3756,0,0,0,40,480.66,137.66,40.13,Not Successful
+197,Movie_197,Horror,230,170,75,61,2019,5.8,90.8,81,Paramount,Hindi,UK,890,1,0,1,90,631.42,320.42,103.03,Not Successful
+198,Movie_198,Thriller,208,82,61,51,2014,8.4,60.6,76,Universal,French,Pakistan,1621,1,0,0,24,421.07,137.07,48.26,Successful
+199,Movie_199,Action,215,130,56,96,2009,5.9,77.8,29,Lionsgate,Urdu,UK,4752,1,0,1,81,554.42,310.42,127.22,Not Successful
+200,Movie_200,Sci-Fi,158,182,68,54,2013,7.3,67.9,24,Disney,Korean,USA,2923,1,1,1,93,525.7,343.7,188.85,Successful
+201,Movie_201,Sci-Fi,55,145,84,42,2014,6.9,92.0,101,Netflix Studios,French,Pakistan,3682,1,0,1,40,613.41,457.41,293.21,Successful
+202,Movie_202,Comedy,160,157,83,50,2004,7.3,83.6,114,Netflix Studios,English,USA,2688,0,0,0,27,447.56,173.56,63.34,Successful
+203,Movie_203,Action,299,190,83,94,2005,9.3,42.7,19,Paramount,French,USA,2438,0,0,1,48,837.11,519.11,163.24,Successful
+204,Movie_204,Action,136,170,63,57,2001,5.0,74.4,100,Lionsgate,Korean,Pakistan,2818,0,0,1,43,525.69,289.69,122.75,Not Successful
+205,Movie_205,Animation,153,185,73,66,2001,5.1,59.1,13,Netflix Studios,English,Pakistan,1554,1,0,1,75,673.53,507.53,305.74,Not Successful
+206,Movie_206,Thriller,127,94,91,79,2018,6.8,48.4,107,Paramount,French,Canada,2785,0,0,1,96,517.28,283.28,121.06,Successful
+207,Movie_207,Thriller,176,94,49,85,2000,8.0,57.5,110,Universal,Hindi,Pakistan,4391,0,0,1,73,627.11,341.11,119.27,Successful
+208,Movie_208,Sci-Fi,119,178,85,47,2001,5.3,62.4,99,Paramount,English,Canada,887,0,1,1,99,443.14,225.14,103.28,Not Successful
+209,Movie_209,Horror,107,142,87,46,2016,7.5,51.6,96,Lionsgate,Urdu,Canada,4944,0,1,0,25,555.72,352.72,173.75,Successful
+210,Movie_210,Horror,99,87,88,89,2011,4.8,89.3,40,Paramount,French,South Korea,4953,0,0,0,72,761.44,622.44,447.8,Not Successful
+211,Movie_211,Horror,181,143,91,88,2005,4.6,48.0,79,Netflix Studios,Spanish,India,2001,0,1,0,24,598.49,338.49,130.19,Not Successful
+212,Movie_212,Horror,14,174,88,70,2003,5.3,51.6,109,Netflix Studios,English,South Korea,559,1,1,0,73,459.75,336.75,273.78,Not Successful
+213,Movie_213,Horror,49,148,42,92,2020,7.3,61.3,100,Warner Bros,French,Pakistan,1876,1,0,0,24,541.87,392.87,263.67,Successful
+214,Movie_214,Adventure,271,113,61,79,2012,4.6,43.4,76,Paramount,Korean,USA,1357,0,1,1,84,677.27,330.27,95.18,Not Successful
+215,Movie_215,Comedy,96,179,69,72,2007,6.2,87.3,6,Paramount,French,Canada,671,1,1,1,61,554.47,452.47,443.6,Not Successful
+216,Movie_216,Thriller,59,94,87,51,2011,8.1,48.7,92,Universal,Hindi,South Korea,4620,1,0,1,36,763.51,612.51,405.64,Successful
+217,Movie_217,Animation,140,167,51,57,2003,7.7,58.4,60,Warner Bros,French,UK,1444,1,1,1,87,575.06,375.06,187.53,Successful
+218,Movie_218,Action,162,98,43,36,2015,5.1,93.3,76,Disney,English,USA,2206,0,1,0,39,430.74,192.74,80.98,Not Successful
+219,Movie_219,Adventure,275,177,59,84,2025,8.6,89.7,19,Lionsgate,Hindi,Canada,3635,0,1,0,74,673.7,379.7,129.15,Successful
+220,Movie_220,Thriller,77,186,61,62,2011,7.3,94.5,20,Paramount,Hindi,UK,1863,0,0,0,44,471.88,374.88,386.47,Successful
+221,Movie_221,Sci-Fi,153,152,73,57,2004,8.7,63.0,31,Sony,Hindi,UK,2272,0,0,0,91,695.64,511.64,278.07,Successful
+222,Movie_222,Romance,264,158,56,50,2017,7.4,74.4,14,Warner Bros,Hindi,South Korea,2732,1,0,0,80,724.15,446.15,160.49,Successful
+223,Movie_223,Drama,117,84,51,93,2009,6.2,84.6,51,Sony,English,UK,2424,0,1,0,39,391.6,223.6,133.1,Not Successful
+224,Movie_224,Comedy,299,134,65,85,2026,7.9,52.2,31,Lionsgate,Urdu,Canada,807,1,1,1,62,515.48,185.48,56.21,Not Successful
+225,Movie_225,Drama,216,100,68,60,2024,6.5,42.5,39,Disney,English,UK,4750,1,0,0,92,659.65,404.65,158.69,Successful
+226,Movie_226,Thriller,188,105,76,96,2002,9.4,56.1,43,Warner Bros,Korean,Canada,1965,0,0,1,57,480.83,249.83,108.15,Successful
+227,Movie_227,Thriller,239,97,74,81,2000,7.8,45.2,10,Lionsgate,Korean,USA,1357,0,0,1,73,640.23,391.23,157.12,Successful
+228,Movie_228,Thriller,118,80,92,35,2000,7.0,84.8,80,Disney,Spanish,USA,614,0,1,1,79,546.22,348.22,175.87,Successful
+229,Movie_229,Action,112,85,61,94,2015,5.9,80.0,13,Paramount,English,Pakistan,4870,1,0,0,21,420.63,295.63,236.5,Not Successful
+230,Movie_230,Comedy,292,125,59,55,2018,8.6,55.4,81,Universal,French,South Korea,3043,0,1,0,44,615.97,242.97,65.14,Successful
+231,Movie_231,Horror,139,132,85,85,2017,8.7,47.5,108,Lionsgate,Hindi,UK,4927,0,0,0,89,712.21,465.21,188.34,Successful
+232,Movie_232,Adventure,34,126,80,50,2002,7.3,40.5,82,Sony,Spanish,India,3138,0,0,1,89,582.75,466.75,402.37,Successful
+233,Movie_233,Comedy,127,120,85,98,2017,8.4,89.0,9,Lionsgate,Hindi,South Korea,3732,0,0,1,44,698.39,562.39,413.52,Successful
+234,Movie_234,Adventure,267,80,80,45,2017,6.6,96.0,106,Universal,Urdu,Canada,3684,1,1,0,63,647.62,274.62,73.62,Successful
+235,Movie_235,Action,156,176,53,67,2020,9.4,54.3,92,Lionsgate,English,USA,2358,1,1,1,53,487.36,239.36,96.52,Successful
+236,Movie_236,Animation,244,179,77,62,2008,5.3,71.3,66,Warner Bros,English,Pakistan,2278,1,1,0,99,774.39,464.39,149.8,Not Successful
+237,Movie_237,Animation,153,144,95,50,2011,8.4,95.5,120,Universal,French,USA,2484,0,1,0,44,595.54,322.54,118.15,Successful
+238,Movie_238,Drama,205,188,93,46,2021,8.7,77.2,42,Netflix Studios,Korean,South Korea,1569,0,1,1,89,643.95,396.95,160.71,Successful
+239,Movie_239,Horror,153,121,75,77,2022,8.7,70.4,33,Disney,Korean,South Korea,4307,1,1,0,50,687.43,501.43,269.59,Successful
+240,Movie_240,Adventure,297,190,51,95,2020,7.1,90.4,115,Lionsgate,Spanish,UK,1615,0,0,1,79,761.0,349.0,84.71,Successful
+241,Movie_241,Drama,290,111,42,97,2015,4.9,56.6,113,Paramount,Korean,South Korea,2092,1,1,1,59,467.94,64.94,16.11,Not Successful
+242,Movie_242,Adventure,120,150,91,43,2025,6.7,55.4,19,Sony,Korean,Canada,1822,1,1,1,39,531.52,392.52,282.39,Successful
+243,Movie_243,Adventure,113,131,79,77,2026,8.5,58.6,112,Sony,Hindi,Pakistan,2993,1,0,1,59,515.59,290.59,129.15,Successful
+244,Movie_244,Comedy,74,129,58,45,2026,8.8,60.3,57,Universal,Spanish,India,3609,1,1,0,31,501.93,370.93,283.15,Successful
+245,Movie_245,Thriller,245,150,81,83,2014,6.1,43.1,113,Sony,Spanish,Pakistan,3307,1,0,1,93,755.31,397.31,110.98,Not Successful
+246,Movie_246,Romance,55,111,78,45,2013,8.4,61.0,117,Netflix Studios,Spanish,Pakistan,3855,1,1,0,81,752.15,580.15,337.3,Successful
+247,Movie_247,Animation,255,98,86,67,2023,5.6,67.6,23,Disney,Spanish,USA,4849,0,0,0,22,646.5,368.5,132.55,Not Successful
+248,Movie_248,Comedy,82,135,51,52,2007,5.2,89.6,79,Universal,Korean,USA,792,0,1,1,31,374.08,213.08,132.35,Not Successful
+249,Movie_249,Adventure,163,90,53,74,2005,4.5,75.3,76,Netflix Studios,Spanish,UK,4481,1,0,0,34,480.33,241.33,100.97,Not Successful
+250,Movie_250,Drama,179,167,83,79,2021,6.6,61.7,51,Netflix Studios,Spanish,USA,599,0,0,1,70,446.4,216.4,94.09,Successful
+251,Movie_251,Action,78,89,62,65,2014,8.2,85.4,60,Universal,English,South Korea,2565,1,1,0,93,652.36,514.36,372.72,Successful
+252,Movie_252,Sci-Fi,178,150,56,54,2008,4.6,48.2,32,Lionsgate,Spanish,UK,928,0,0,0,67,354.64,144.64,68.88,Not Successful
+253,Movie_253,Comedy,294,187,84,85,2014,9.2,62.4,79,Netflix Studios,Urdu,Canada,1771,0,1,0,50,654.43,281.43,75.45,Successful
+254,Movie_254,Thriller,129,102,67,82,2026,7.5,81.6,45,Universal,Korean,UK,2639,1,0,1,38,616.91,442.91,254.55,Successful
+255,Movie_255,Thriller,186,144,90,83,2013,7.0,93.0,7,Lionsgate,Spanish,USA,1379,0,0,1,66,663.1,470.1,243.58,Successful
+256,Movie_256,Sci-Fi,261,187,76,76,2022,6.6,40.3,26,Paramount,English,Canada,970,0,0,0,22,370.4,83.4,29.06,Not Successful
+257,Movie_257,Thriller,133,189,64,71,2021,8.9,73.2,59,Warner Bros,Korean,India,571,1,0,1,84,535.85,343.85,179.09,Successful
+258,Movie_258,Animation,180,125,65,62,2023,5.2,42.7,33,Paramount,French,South Korea,4788,1,0,1,56,572.72,359.72,168.88,Not Successful
+259,Movie_259,Romance,168,190,52,88,2004,5.4,42.6,51,Warner Bros,Urdu,Pakistan,4752,0,0,1,78,438.41,219.41,100.19,Not Successful
+260,Movie_260,Drama,171,169,84,81,2003,5.0,63.6,63,Netflix Studios,Spanish,USA,1998,0,1,1,36,642.03,408.03,174.37,Not Successful
+261,Movie_261,Thriller,289,139,77,77,2026,6.4,64.8,58,Netflix Studios,English,Pakistan,3083,0,1,1,62,527.23,180.23,51.94,Not Successful
+262,Movie_262,Thriller,145,127,91,71,2017,9.0,75.8,43,Lionsgate,Spanish,USA,3923,1,0,1,60,722.26,534.26,284.18,Successful
+263,Movie_263,Adventure,59,87,87,48,2010,5.4,44.0,74,Paramount,Hindi,Canada,1272,1,1,1,98,592.23,459.23,345.29,Not Successful
+264,Movie_264,Animation,12,164,100,57,2013,9.0,88.2,61,Lionsgate,Urdu,South Korea,1446,1,0,1,30,507.35,434.35,595.0,Successful
+265,Movie_265,Adventure,149,129,50,50,2006,6.7,43.0,42,Sony,Korean,South Korea,1090,0,0,1,94,587.17,396.17,207.42,Successful
+266,Movie_266,Action,120,120,100,97,2018,4.9,66.8,14,Lionsgate,English,India,4305,1,1,0,27,700.69,566.69,422.9,Not Successful
+267,Movie_267,Action,219,175,75,93,2025,8.1,47.1,64,Paramount,Korean,USA,2370,0,0,1,48,780.58,497.58,175.82,Successful
+268,Movie_268,Adventure,82,103,84,68,2013,8.4,47.8,73,Netflix Studios,Korean,India,1603,1,1,0,28,508.2,353.2,227.87,Successful
+269,Movie_269,Comedy,65,185,65,95,2015,8.4,87.8,102,Warner Bros,Korean,UK,1028,0,1,0,72,643.71,476.71,285.46,Successful
+270,Movie_270,Horror,148,114,56,52,2013,5.6,90.6,45,Disney,Hindi,Pakistan,943,1,0,1,69,419.73,226.73,117.48,Not Successful
+271,Movie_271,Thriller,167,123,70,49,2008,4.6,54.8,101,Lionsgate,English,India,2811,1,0,0,57,447.26,179.26,66.89,Not Successful
+272,Movie_272,Animation,33,130,72,90,2006,6.4,81.8,41,Netflix Studios,Urdu,USA,599,0,1,1,55,605.27,531.27,717.93,Not Successful
+273,Movie_273,Sci-Fi,220,163,46,97,2014,7.6,95.9,50,Sony,Urdu,UK,4557,0,1,1,74,832.08,562.08,208.18,Successful
+274,Movie_274,Action,47,167,88,69,2013,9.1,96.5,11,Universal,Urdu,Canada,3031,1,0,0,99,793.7,735.7,1268.45,Successful
+275,Movie_275,Comedy,192,122,71,93,2023,8.6,48.5,53,Warner Bros,Urdu,Canada,1557,1,1,1,84,569.88,324.88,132.6,Successful
+276,Movie_276,Thriller,238,100,44,96,2006,8.0,46.7,43,Netflix Studios,Hindi,UK,3643,0,1,1,35,488.19,207.19,73.73,Successful
+277,Movie_277,Comedy,285,134,65,83,2021,6.0,45.2,114,Netflix Studios,Spanish,India,2469,0,1,1,80,788.93,389.93,97.73,Not Successful
+278,Movie_278,Horror,286,87,96,94,2006,6.7,94.2,40,Disney,Korean,USA,2558,1,0,0,64,666.64,340.64,104.49,Successful
+279,Movie_279,Romance,40,121,55,38,2008,5.5,65.2,68,Paramount,Korean,South Korea,904,1,0,0,71,383.66,275.66,255.24,Not Successful
+280,Movie_280,Romance,94,112,55,80,2000,5.2,55.1,73,Paramount,French,India,3424,1,0,1,23,577.12,410.12,245.58,Not Successful
+281,Movie_281,Adventure,233,162,52,97,2011,6.2,70.1,82,Disney,Spanish,Pakistan,2986,0,1,1,65,646.19,331.19,105.14,Not Successful
+282,Movie_282,Adventure,186,128,73,56,2003,6.8,40.5,93,Disney,Korean,India,4994,0,1,1,61,603.22,324.22,116.21,Successful
+283,Movie_283,Romance,132,181,75,50,2024,7.6,59.3,12,Disney,French,USA,2409,0,1,0,54,473.92,329.92,229.11,Successful
+284,Movie_284,Sci-Fi,116,175,66,45,2004,7.1,95.6,65,Universal,Spanish,Canada,4192,0,1,0,95,785.14,604.14,333.78,Successful
+285,Movie_285,Horror,73,136,41,100,2018,8.8,86.3,42,Warner Bros,Urdu,India,4867,1,1,1,44,695.48,580.48,504.77,Successful
+286,Movie_286,Adventure,205,162,61,57,2015,9.3,61.7,78,Disney,Spanish,India,4362,1,0,0,24,481.44,198.44,70.12,Successful
+287,Movie_287,Drama,223,111,71,38,2018,8.5,66.9,21,Sony,Korean,South Korea,2174,0,1,0,83,746.47,502.47,205.93,Successful
+288,Movie_288,Romance,85,185,65,46,2006,6.1,48.6,40,Warner Bros,French,UK,3437,0,0,0,53,452.95,327.95,262.36,Not Successful
+289,Movie_289,Horror,279,188,96,65,2020,7.4,56.8,99,Sony,Spanish,India,3279,1,1,0,37,635.91,257.91,68.23,Successful
+290,Movie_290,Drama,264,97,68,90,2009,6.7,55.5,11,Paramount,Korean,Pakistan,4132,0,0,1,77,545.2,270.2,98.25,Successful
+291,Movie_291,Drama,20,174,60,71,2007,8.7,97.0,83,Disney,English,Canada,1800,0,0,1,95,768.05,665.05,645.68,Successful
+292,Movie_292,Romance,155,150,94,88,2003,5.4,47.7,12,Paramount,Spanish,UK,3440,1,0,1,55,527.6,360.6,215.93,Not Successful
+293,Movie_293,Romance,33,153,46,82,2010,8.2,87.7,63,Netflix Studios,Spanish,USA,1193,0,0,0,99,622.04,526.04,547.96,Successful
+294,Movie_294,Thriller,50,120,65,96,2007,6.7,50.0,64,Disney,Urdu,Canada,3543,0,1,0,33,628.69,514.69,451.48,Successful
+295,Movie_295,Horror,35,144,98,62,2020,6.7,66.7,8,Lionsgate,Hindi,USA,3713,0,1,0,97,705.6,662.6,1540.93,Successful
+296,Movie_296,Action,64,94,40,92,2008,9.3,55.8,24,Netflix Studios,Korean,India,1073,0,1,0,27,534.66,446.66,507.57,Successful
+297,Movie_297,Sci-Fi,141,182,78,83,2008,4.6,44.5,14,Disney,Hindi,South Korea,3801,0,0,1,29,536.19,381.19,245.93,Not Successful
+298,Movie_298,Drama,300,172,97,70,2020,6.6,40.4,27,Sony,Hindi,India,4528,0,1,0,100,861.46,534.46,163.44,Successful
+299,Movie_299,Animation,154,173,86,40,2023,4.7,42.6,59,Netflix Studios,Spanish,Pakistan,1030,0,1,1,92,514.03,301.03,141.33,Not Successful
+300,Movie_300,Action,218,102,43,92,2005,6.6,58.9,74,Paramount,Korean,Pakistan,2287,1,1,0,68,489.94,197.94,67.79,Successful
+301,Movie_301,Thriller,118,181,78,63,2026,6.4,57.1,70,Disney,Spanish,South Korea,1761,0,1,1,53,663.85,475.85,253.11,Not Successful
+302,Movie_302,Animation,156,124,50,62,2014,9.3,75.4,84,Paramount,Korean,UK,2014,1,1,0,84,579.32,339.32,141.38,Successful
+303,Movie_303,Adventure,180,160,75,60,2016,8.4,53.4,10,Netflix Studios,Urdu,Pakistan,1036,0,1,1,63,516.24,326.24,171.71,Successful
+304,Movie_304,Comedy,171,145,41,62,2008,5.0,65.5,113,Paramount,Hindi,Canada,1966,1,1,0,27,592.94,308.94,108.78,Not Successful
+305,Movie_305,Drama,34,172,100,91,2010,7.2,50.3,70,Netflix Studios,Spanish,USA,4086,0,1,1,65,563.86,459.86,442.17,Successful
+306,Movie_306,Sci-Fi,87,132,60,52,2010,5.5,58.6,114,Universal,Spanish,Pakistan,3254,0,1,1,21,479.05,278.05,138.33,Not Successful
+307,Movie_307,Comedy,114,139,55,93,2016,7.5,82.2,60,Universal,Spanish,UK,4787,0,0,0,66,610.56,436.56,250.9,Successful
+308,Movie_308,Sci-Fi,18,142,82,83,2015,9.3,75.7,50,Disney,English,USA,3416,0,0,0,53,627.43,559.43,822.69,Successful
+309,Movie_309,Thriller,281,92,99,87,2009,7.7,74.9,116,Disney,Urdu,UK,4119,0,1,1,54,696.79,299.79,75.51,Successful
+310,Movie_310,Sci-Fi,230,184,46,51,2009,6.0,81.3,112,Netflix Studios,Urdu,Canada,2801,1,1,1,52,559.69,217.69,63.65,Not Successful
+311,Movie_311,Comedy,81,120,97,63,2016,6.1,72.0,78,Netflix Studios,English,USA,3528,0,0,1,53,583.77,424.77,267.15,Not Successful
+312,Movie_312,Sci-Fi,56,118,79,69,2008,9.2,72.7,78,Warner Bros,Spanish,USA,2461,1,1,0,26,579.71,445.71,332.62,Successful
+313,Movie_313,Horror,246,177,100,85,2002,4.8,90.2,31,Paramount,Urdu,Pakistan,1322,0,1,0,73,781.73,504.73,182.21,Not Successful
+314,Movie_314,Drama,234,108,53,91,2006,4.7,61.6,22,Universal,Korean,Pakistan,1033,0,1,0,67,510.48,254.48,99.41,Not Successful
+315,Movie_315,Action,111,181,50,56,2007,4.6,56.0,83,Paramount,French,UK,1124,1,0,0,20,317.79,123.79,63.81,Not Successful
+316,Movie_316,Comedy,30,85,59,81,2020,5.2,60.0,5,Disney,Spanish,South Korea,4072,1,0,1,26,408.11,373.11,1066.03,Not Successful
+317,Movie_317,Action,189,166,50,38,2026,7.0,66.7,113,Paramount,Urdu,South Korea,3610,0,1,1,83,635.97,333.97,110.59,Successful
+318,Movie_318,Drama,176,159,96,35,2016,5.0,92.2,117,Universal,English,USA,1889,1,0,1,96,686.58,393.58,134.33,Not Successful
+319,Movie_319,Adventure,201,99,57,93,2010,6.8,75.4,58,Netflix Studios,English,UK,682,1,1,0,55,475.58,216.58,83.62,Successful
+320,Movie_320,Sci-Fi,75,100,98,93,2019,5.2,50.0,106,Paramount,Korean,USA,4047,0,0,0,54,513.92,332.92,183.93,Not Successful
+321,Movie_321,Action,252,98,48,91,2020,8.8,83.7,24,Netflix Studios,French,India,1423,1,0,1,89,615.34,339.34,122.95,Successful
+322,Movie_322,Horror,257,144,60,44,2024,6.4,96.3,87,Lionsgate,Korean,USA,1086,0,0,1,64,621.04,277.04,80.53,Not Successful
+323,Movie_323,Adventure,10,172,42,74,2011,6.7,86.8,116,Sony,Korean,Canada,4617,0,1,0,85,486.19,360.19,285.87,Successful
+324,Movie_324,Action,73,175,96,46,2003,6.3,66.2,25,Warner Bros,Korean,Pakistan,2058,1,1,1,58,607.04,509.04,519.43,Not Successful
+325,Movie_325,Action,175,126,51,63,2025,5.4,66.0,68,Disney,French,South Korea,2393,1,0,1,84,542.34,299.34,123.19,Not Successful
+326,Movie_326,Adventure,162,148,86,95,2023,8.5,52.1,91,Netflix Studios,Korean,Pakistan,4862,0,1,0,29,581.56,328.56,129.87,Successful
+327,Movie_327,Thriller,65,162,80,100,2003,5.2,65.6,61,Paramount,English,USA,4064,0,1,1,53,658.74,532.74,422.81,Not Successful
+328,Movie_328,Romance,76,142,84,98,2010,9.4,83.8,49,Disney,English,India,1688,0,0,0,71,495.8,370.8,296.64,Successful
+329,Movie_329,Adventure,56,84,49,78,2001,6.4,79.2,40,Sony,Urdu,South Korea,2649,0,1,0,21,459.96,363.96,379.12,Not Successful
+330,Movie_330,Action,127,89,69,100,2025,5.2,88.9,17,Warner Bros,English,USA,4016,1,1,0,77,485.03,341.03,236.83,Not Successful
+331,Movie_331,Adventure,61,105,61,91,2023,7.8,59.2,18,Lionsgate,Urdu,South Korea,2786,1,0,1,51,476.23,397.23,502.82,Successful
+332,Movie_332,Action,222,105,57,55,2025,5.8,55.2,95,Warner Bros,English,South Korea,1413,0,0,1,63,569.92,252.92,79.79,Not Successful
+333,Movie_333,Sci-Fi,198,175,41,65,2009,7.9,63.7,11,Disney,Spanish,Pakistan,3910,1,1,1,84,658.5,449.5,215.07,Successful
+334,Movie_334,Drama,221,135,78,99,2013,7.8,62.4,14,Netflix Studios,Spanish,Canada,1860,1,0,0,21,500.43,265.43,112.95,Successful
+335,Movie_335,Romance,61,141,63,84,2026,6.7,81.7,48,Disney,Urdu,South Korea,4444,1,0,0,23,596.83,487.83,447.55,Successful
+336,Movie_336,Comedy,51,84,79,82,2025,6.4,97.4,109,Disney,Korean,South Korea,2507,0,1,1,89,692.08,532.08,332.55,Not Successful
+337,Movie_337,Horror,74,82,41,51,2001,7.9,44.9,64,Paramount,Urdu,Pakistan,2402,0,1,0,23,376.83,238.83,173.07,Successful
+338,Movie_338,Drama,219,105,81,83,2002,6.4,89.4,112,Universal,Urdu,UK,4508,1,0,0,92,842.96,511.96,154.67,Not Successful
+339,Movie_339,Horror,121,85,98,92,2011,6.2,56.7,72,Sony,Hindi,Pakistan,1587,1,0,1,39,737.76,544.76,282.26,Not Successful
+340,Movie_340,Drama,268,137,51,70,2026,5.7,94.3,40,Warner Bros,French,India,1186,0,0,1,68,521.85,213.85,69.43,Not Successful
+341,Movie_341,Adventure,47,163,79,65,2006,6.2,90.6,14,Paramount,French,Pakistan,791,0,0,1,58,468.35,407.35,667.79,Not Successful
+342,Movie_342,Thriller,125,164,46,56,2023,6.1,56.4,44,Paramount,Korean,UK,2844,1,1,0,26,480.46,311.46,184.3,Not Successful
+343,Movie_343,Comedy,44,178,76,79,2023,7.6,44.4,89,Disney,Hindi,Pakistan,1391,0,0,0,27,590.1,457.1,343.68,Successful
+344,Movie_344,Adventure,184,180,62,70,2013,5.8,69.7,71,Paramount,Spanish,South Korea,725,1,1,0,30,592.38,337.38,132.31,Not Successful
+345,Movie_345,Adventure,111,125,96,70,2002,5.1,87.0,51,Paramount,English,USA,3453,0,1,0,28,571.5,409.5,252.78,Not Successful
+346,Movie_346,Adventure,211,80,64,40,2024,7.3,75.9,106,Disney,Urdu,UK,3311,0,0,0,84,482.34,165.34,52.16,Successful
+347,Movie_347,Adventure,193,116,46,79,2005,9.1,70.0,113,Sony,Urdu,India,2490,0,1,0,70,479.08,173.08,56.56,Successful
+348,Movie_348,Drama,217,87,87,83,2006,8.4,47.7,95,Lionsgate,English,India,3908,0,0,0,90,629.74,317.74,101.84,Successful
+349,Movie_349,Animation,296,83,68,75,2018,6.7,65.5,108,Disney,Korean,Pakistan,3541,0,0,0,70,784.46,380.46,94.17,Successful
+350,Movie_350,Animation,98,189,87,56,2023,7.4,96.1,59,Warner Bros,Urdu,Pakistan,3004,1,0,1,67,578.57,421.57,268.52,Successful
+351,Movie_351,Drama,269,178,87,48,2002,7.7,42.9,14,Disney,Korean,Canada,2193,1,0,1,55,652.48,369.48,130.56,Successful
+352,Movie_352,Drama,258,102,87,98,2021,8.8,83.4,12,Disney,Hindi,Pakistan,3099,1,0,1,51,556.18,286.18,105.99,Successful
+353,Movie_353,Sci-Fi,36,145,67,77,2023,8.2,79.7,44,Lionsgate,Spanish,South Korea,3542,1,0,0,67,671.8,591.8,739.75,Successful
+354,Movie_354,Comedy,75,161,88,43,2018,6.0,71.7,25,Disney,Korean,Canada,3452,0,0,0,47,621.14,521.14,521.14,Not Successful
+355,Movie_355,Horror,88,165,91,65,2013,8.6,92.4,64,Lionsgate,Spanish,Pakistan,3033,0,1,1,62,565.6,413.6,272.11,Successful
+356,Movie_356,Sci-Fi,43,153,80,95,2005,6.7,86.9,46,Universal,Korean,Pakistan,4383,1,0,0,56,620.15,531.15,596.8,Successful
+357,Movie_357,Animation,135,146,71,73,2005,8.4,50.9,51,Paramount,English,UK,3627,1,0,0,67,617.4,431.4,231.94,Successful
+358,Movie_358,Action,242,184,95,81,2021,5.4,63.8,21,Disney,Urdu,Pakistan,853,0,1,1,32,646.68,383.68,145.89,Not Successful
+359,Movie_359,Animation,248,102,50,85,2012,5.2,95.1,41,Sony,Hindi,Pakistan,2519,1,0,0,29,456.32,167.32,57.9,Not Successful
+360,Movie_360,Romance,161,166,95,44,2009,4.9,88.3,86,Disney,Spanish,South Korea,3940,0,0,0,58,550.96,303.96,123.06,Not Successful
+361,Movie_361,Animation,194,157,60,65,2005,5.4,90.5,40,Universal,Hindi,USA,2893,1,1,1,70,458.24,224.24,95.83,Not Successful
+362,Movie_362,Animation,248,80,89,49,2010,4.6,84.8,31,Sony,Korean,South Korea,4272,1,0,0,25,503.78,224.78,80.57,Not Successful
+363,Movie_363,Drama,10,118,50,50,2024,7.7,61.1,29,Paramount,French,India,3738,0,1,1,55,523.18,484.18,1241.49,Successful
+364,Movie_364,Animation,54,95,73,81,2011,7.3,42.9,100,Warner Bros,Hindi,Canada,3243,1,0,1,64,661.71,507.71,329.68,Successful
+365,Movie_365,Adventure,84,189,64,74,2023,8.7,77.9,84,Warner Bros,French,South Korea,3622,0,1,1,52,676.81,508.81,302.86,Successful
+366,Movie_366,Adventure,140,136,68,57,2003,6.0,88.8,50,Universal,Spanish,USA,1226,0,0,0,87,660.46,470.46,247.61,Not Successful
+367,Movie_367,Drama,214,159,61,71,2018,5.8,56.9,34,Warner Bros,Urdu,Canada,2229,1,1,0,26,528.55,280.55,113.13,Not Successful
+368,Movie_368,Adventure,213,171,68,86,2011,7.6,70.3,55,Paramount,Urdu,Pakistan,3553,1,1,0,80,647.89,379.89,141.75,Successful
+369,Movie_369,Thriller,34,116,97,39,2019,7.2,59.5,38,Disney,Hindi,UK,5000,1,0,0,60,503.48,431.48,599.28,Successful
+370,Movie_370,Action,98,157,69,67,2000,8.0,68.5,67,Warner Bros,English,USA,1648,0,0,0,50,454.92,289.92,175.71,Successful
+371,Movie_371,Horror,278,118,65,43,2009,6.9,95.6,96,Netflix Studios,Spanish,South Korea,3502,1,0,1,49,550.19,176.19,47.11,Not Successful
+372,Movie_372,Romance,63,165,70,91,2000,7.6,61.2,94,Warner Bros,English,South Korea,2972,1,0,0,29,538.3,381.3,242.87,Successful
+373,Movie_373,Drama,214,128,50,51,2007,5.8,47.6,47,Disney,Hindi,UK,1516,1,1,0,57,587.3,326.3,125.02,Not Successful
+374,Movie_374,Comedy,251,132,52,39,2012,6.5,97.4,104,Disney,Korean,South Korea,2560,0,0,0,33,423.15,68.15,19.2,Not Successful
+375,Movie_375,Drama,108,136,86,61,2002,8.4,48.1,11,Netflix Studios,French,South Korea,2540,1,0,1,33,718.93,599.93,504.14,Successful
+376,Movie_376,Animation,118,169,55,95,2016,6.5,91.3,83,Netflix Studios,Korean,UK,4648,0,1,0,33,505.97,304.97,151.73,Successful
+377,Movie_377,Thriller,157,148,100,42,2004,6.1,72.6,101,Warner Bros,French,India,3832,0,1,0,92,775.87,517.87,200.72,Not Successful
+378,Movie_378,Animation,122,102,97,92,2007,8.9,45.9,66,Sony,English,India,1025,1,1,0,81,833.52,645.52,343.36,Successful
+379,Movie_379,Comedy,215,165,61,49,2003,6.8,43.7,18,Sony,Spanish,Pakistan,2162,0,0,1,32,421.81,188.81,81.03,Not Successful
+380,Movie_380,Adventure,22,162,77,37,2026,5.4,85.7,22,Disney,Urdu,UK,3861,1,0,0,78,487.78,443.78,1008.59,Not Successful
+381,Movie_381,Action,16,168,88,36,2025,7.2,90.4,74,Lionsgate,French,India,2015,1,0,0,79,715.33,625.33,694.81,Successful
+382,Movie_382,Adventure,122,93,87,67,2003,7.2,66.8,26,Warner Bros,French,South Korea,1572,1,1,1,55,530.45,382.45,258.41,Successful
+383,Movie_383,Horror,150,88,44,59,2004,9.5,50.9,116,Netflix Studios,Urdu,India,622,1,1,1,56,603.58,337.58,126.91,Successful
+384,Movie_384,Romance,42,143,99,82,2006,8.7,75.1,14,Paramount,French,Canada,778,1,0,0,27,511.39,455.39,813.2,Successful
+385,Movie_385,Sci-Fi,273,145,47,58,2018,7.4,73.1,42,Paramount,English,UK,2689,0,0,0,69,628.87,313.87,99.64,Successful
+386,Movie_386,Drama,241,164,52,82,2002,8.7,56.9,69,Sony,English,USA,583,1,1,1,84,730.03,420.03,135.49,Successful
+387,Movie_387,Horror,240,84,95,80,2025,9.1,94.5,30,Universal,Spanish,India,3111,1,0,1,44,893.58,623.58,230.96,Successful
+388,Movie_388,Thriller,55,83,52,63,2015,7.0,76.1,41,Netflix Studios,English,India,1353,0,1,1,70,574.3,478.3,498.23,Successful
+389,Movie_389,Comedy,243,100,62,79,2007,5.3,66.6,82,Paramount,Korean,USA,3082,1,1,0,66,469.07,144.07,44.33,Not Successful
+390,Movie_390,Action,291,150,73,37,2006,6.1,43.1,19,Warner Bros,Korean,USA,1411,1,0,0,79,671.27,361.27,116.54,Not Successful
+391,Movie_391,Drama,260,92,80,42,2010,7.9,91.3,8,Warner Bros,English,India,1730,1,1,0,24,665.52,397.52,148.33,Successful
+392,Movie_392,Action,93,181,74,35,2000,6.6,84.3,109,Disney,English,UK,1195,0,1,0,97,498.98,296.98,147.02,Successful
+393,Movie_393,Adventure,105,125,79,68,2022,9.4,58.0,65,Warner Bros,Urdu,South Korea,735,0,0,1,65,639.97,469.97,276.45,Successful
+394,Movie_394,Romance,116,114,63,56,2024,6.4,68.7,39,Warner Bros,Urdu,India,2324,1,0,1,40,587.2,432.2,278.84,Not Successful
+395,Movie_395,Adventure,25,116,88,81,2000,7.0,60.3,26,Lionsgate,Korean,India,3355,0,1,1,34,459.6,408.6,801.18,Successful
+396,Movie_396,Comedy,300,140,57,44,2020,7.4,76.2,60,Sony,Hindi,USA,813,0,1,0,92,454.36,94.36,26.21,Not Successful
+397,Movie_397,Animation,225,171,76,73,2011,7.7,79.6,81,Sony,Hindi,India,1828,1,0,0,62,556.89,250.89,81.99,Successful
+398,Movie_398,Sci-Fi,175,142,75,70,2020,6.8,95.7,73,Netflix Studios,English,Pakistan,3084,1,0,1,49,615.93,367.93,148.36,Successful
+399,Movie_399,Sci-Fi,288,107,62,81,2019,6.7,90.7,43,Disney,French,South Korea,3440,0,1,0,33,533.02,202.02,61.03,Not Successful
+400,Movie_400,Action,36,81,40,88,2001,5.9,40.1,84,Warner Bros,Urdu,Canada,2831,1,1,1,75,451.97,331.97,276.64,Not Successful
+401,Movie_401,Horror,171,184,58,42,2017,9.2,66.8,96,Disney,French,UK,3307,1,1,0,40,688.31,421.31,157.79,Successful
+402,Movie_402,Horror,289,124,68,66,2005,5.6,52.7,61,Sony,English,Pakistan,2654,1,0,1,53,619.56,269.56,77.02,Not Successful
+403,Movie_403,Action,241,162,66,45,2018,5.0,63.4,54,Sony,English,USA,4727,1,1,1,68,508.84,213.84,72.49,Not Successful
+404,Movie_404,Thriller,178,180,42,90,2003,5.2,49.1,104,Netflix Studios,Hindi,UK,2722,0,0,1,59,661.06,379.06,134.42,Not Successful
+405,Movie_405,Sci-Fi,154,156,84,50,2024,9.5,97.8,9,Sony,French,USA,1641,0,1,0,39,566.96,403.96,247.83,Successful
+406,Movie_406,Romance,52,134,76,98,2014,7.9,81.3,120,Warner Bros,Hindi,India,3095,1,0,0,82,571.76,399.76,232.42,Successful
+407,Movie_407,Comedy,60,81,50,92,2009,5.9,76.8,77,Universal,Hindi,USA,2369,0,0,0,69,604.84,467.84,341.49,Not Successful
+408,Movie_408,Adventure,196,143,74,56,2013,8.5,71.4,100,Paramount,Urdu,India,2683,1,0,0,86,691.96,395.96,133.77,Successful
+409,Movie_409,Drama,39,119,100,98,2022,9.4,86.7,116,Paramount,French,South Korea,2945,0,0,1,59,778.27,623.27,402.11,Successful
+410,Movie_410,Sci-Fi,199,91,67,58,2013,5.1,62.4,43,Disney,Spanish,India,4342,0,0,0,61,469.38,227.38,93.96,Not Successful
+411,Movie_411,Comedy,268,95,52,46,2000,7.0,72.2,38,Paramount,French,Pakistan,3973,1,1,0,61,512.53,206.53,67.49,Not Successful
+412,Movie_412,Drama,89,108,56,95,2018,8.7,62.8,13,Netflix Studios,French,Canada,3407,0,0,0,36,673.0,571.0,559.8,Successful
+413,Movie_413,Horror,144,90,91,83,2019,6.3,53.2,79,Lionsgate,Urdu,UK,2655,0,1,1,26,650.07,427.07,191.51,Not Successful
+414,Movie_414,Animation,96,87,41,41,2004,5.0,97.0,81,Sony,Korean,Pakistan,4807,1,1,0,52,586.36,409.36,231.28,Not Successful
+415,Movie_415,Animation,266,88,42,82,2010,9.3,70.7,37,Lionsgate,Spanish,USA,724,1,0,1,38,460.52,157.52,51.99,Not Successful
+416,Movie_416,Horror,87,187,71,88,2006,6.5,80.4,109,Universal,French,South Korea,889,0,0,1,69,582.49,386.49,197.19,Successful
+417,Movie_417,Drama,278,165,83,74,2022,9.2,81.3,118,Paramount,French,Pakistan,1595,0,1,1,72,586.78,190.78,48.18,Successful
+418,Movie_418,Horror,64,137,64,88,2004,5.7,45.3,50,Universal,French,India,1825,0,1,1,90,504.01,390.01,342.11,Not Successful
+419,Movie_419,Action,128,130,94,98,2014,4.7,55.2,72,Universal,English,USA,4185,1,0,1,92,514.97,314.97,157.49,Not Successful
+420,Movie_420,Comedy,114,172,66,95,2002,7.6,77.5,34,Warner Bros,Spanish,USA,2419,0,0,0,54,554.74,406.74,274.82,Successful
+421,Movie_421,Drama,50,104,42,61,2007,4.6,62.5,29,Warner Bros,Korean,UK,3127,0,1,1,55,461.57,382.57,484.27,Not Successful
+422,Movie_422,Drama,200,94,65,36,2012,7.4,59.5,31,Warner Bros,Korean,South Korea,1785,1,0,0,42,617.47,386.47,167.3,Successful
+423,Movie_423,Horror,121,179,65,96,2015,6.8,41.9,74,Warner Bros,Spanish,South Korea,2690,1,0,1,62,673.37,478.37,245.32,Successful
+424,Movie_424,Thriller,283,121,68,92,2013,6.6,49.0,62,Disney,Spanish,Canada,2365,1,1,0,48,579.29,234.29,67.91,Successful
+425,Movie_425,Thriller,129,141,55,77,2012,8.9,90.3,75,Warner Bros,English,Pakistan,3743,0,1,0,83,695.41,491.41,240.89,Successful
+426,Movie_426,Thriller,126,117,99,82,2000,9.1,54.2,110,Netflix Studios,Spanish,India,4981,0,1,0,55,556.38,320.38,135.75,Successful
+427,Movie_427,Action,88,110,78,47,2004,5.1,50.3,29,Lionsgate,Korean,South Korea,3279,1,0,1,28,494.21,377.21,322.4,Not Successful
+428,Movie_428,Thriller,97,178,85,57,2004,8.5,84.5,110,Netflix Studios,Spanish,Canada,3319,1,0,1,22,693.1,486.1,234.83,Successful
+429,Movie_429,Adventure,168,163,76,71,2012,7.8,73.0,79,Warner Bros,French,South Korea,3230,1,1,1,79,674.78,427.78,173.19,Successful
+430,Movie_430,Thriller,299,188,47,60,2013,9.3,40.1,41,Paramount,Korean,India,1650,0,0,0,51,441.44,101.44,29.84,Not Successful
+431,Movie_431,Horror,126,138,95,48,2011,9.5,87.8,97,Disney,Hindi,Pakistan,1190,1,0,0,50,644.2,421.2,188.88,Successful
+432,Movie_432,Animation,29,155,72,41,2006,7.0,52.8,93,Paramount,Spanish,USA,3002,0,0,0,42,511.65,389.65,319.39,Successful
+433,Movie_433,Sci-Fi,217,98,66,38,2025,6.5,67.7,71,Sony,Hindi,Canada,4401,0,1,1,54,653.89,365.89,127.05,Successful
+434,Movie_434,Animation,286,186,87,93,2013,6.3,40.7,44,Sony,Korean,Pakistan,1001,1,0,1,44,666.95,336.95,102.11,Not Successful
+435,Movie_435,Animation,280,121,49,65,2024,6.3,49.8,96,Paramount,English,South Korea,3559,0,1,1,38,431.98,55.98,14.89,Not Successful
+436,Movie_436,Animation,27,180,97,82,2024,6.7,75.6,79,Paramount,French,USA,2115,1,1,1,78,524.55,418.55,394.86,Successful
+437,Movie_437,Animation,145,140,65,91,2023,9.5,68.7,89,Netflix Studios,French,USA,1060,0,1,1,20,732.15,498.15,212.88,Successful
+438,Movie_438,Action,235,168,51,86,2013,5.9,44.6,94,Disney,Hindi,South Korea,2210,1,1,1,91,759.18,430.18,130.75,Not Successful
+439,Movie_439,Action,164,136,67,59,2011,6.5,93.4,119,Netflix Studios,French,USA,4505,1,0,0,32,697.12,414.12,146.33,Successful
+440,Movie_440,Thriller,79,159,49,98,2025,8.5,85.7,100,Sony,Spanish,UK,3610,1,0,0,56,654.6,475.6,265.7,Successful
+441,Movie_441,Action,264,160,47,58,2017,7.1,62.3,96,Lionsgate,Urdu,Canada,1065,0,1,1,32,544.25,184.25,51.18,Successful
+442,Movie_442,Comedy,63,83,92,70,2008,4.6,52.0,103,Netflix Studios,English,UK,1002,0,0,0,20,496.33,330.33,198.99,Not Successful
+443,Movie_443,Thriller,101,124,40,92,2008,6.1,55.4,17,Paramount,Spanish,UK,3975,0,0,0,20,429.38,311.38,263.88,Not Successful
+444,Movie_444,Adventure,36,80,40,93,2014,6.8,71.0,95,Paramount,Korean,Pakistan,4013,1,0,0,30,413.55,282.55,215.69,Successful
+445,Movie_445,Adventure,98,153,55,88,2026,4.6,53.7,27,Paramount,English,UK,4039,0,1,1,76,424.88,299.88,239.9,Not Successful
+446,Movie_446,Horror,80,105,71,83,2010,9.3,50.2,99,Disney,Urdu,Pakistan,3729,0,1,1,97,865.27,686.27,383.39,Successful
+447,Movie_447,Thriller,40,146,52,45,2007,8.1,60.6,97,Netflix Studios,French,UK,4664,1,0,0,79,604.92,467.92,341.55,Successful
+448,Movie_448,Thriller,174,178,87,72,2024,8.4,73.7,5,Sony,Hindi,India,859,1,1,0,99,810.51,631.51,352.8,Successful
+449,Movie_449,Adventure,20,119,52,59,2002,7.8,45.5,18,Warner Bros,Spanish,India,3522,0,0,1,94,603.22,565.22,1487.42,Successful
+450,Movie_450,Sci-Fi,93,94,67,48,2014,9.3,60.5,58,Universal,Urdu,South Korea,852,0,0,0,84,510.73,359.73,238.23,Successful
+451,Movie_451,Drama,183,123,75,85,2025,8.3,95.5,108,Netflix Studios,Korean,UK,2812,0,1,0,68,554.64,263.64,90.6,Successful
+452,Movie_452,Comedy,27,106,58,45,2019,4.7,70.8,26,Warner Bros,Hindi,South Korea,2845,0,1,1,45,364.04,311.04,586.87,Not Successful
+453,Movie_453,Romance,133,150,94,50,2019,6.1,58.0,50,Disney,Spanish,UK,1981,0,1,1,68,698.13,515.13,281.49,Not Successful
+454,Movie_454,Sci-Fi,214,125,94,69,2026,5.6,49.7,51,Sony,English,USA,3487,0,1,1,31,627.73,362.73,136.88,Not Successful
+455,Movie_455,Action,114,92,46,95,2012,6.9,48.9,39,Paramount,Spanish,Pakistan,4398,1,1,0,69,542.49,389.49,254.57,Successful
+456,Movie_456,Comedy,104,182,75,38,2017,7.2,75.7,10,Netflix Studios,English,UK,2367,1,0,0,74,676.43,562.43,493.36,Successful
+457,Movie_457,Sci-Fi,139,177,84,63,2020,8.5,68.9,52,Lionsgate,English,USA,1704,0,0,0,28,566.39,375.39,196.54,Successful
+458,Movie_458,Action,84,130,50,90,2003,8.5,97.7,94,Universal,Urdu,UK,4209,0,0,1,22,500.91,322.91,181.41,Successful
+459,Movie_459,Romance,295,188,83,68,2018,5.4,43.1,114,Netflix Studios,Hindi,South Korea,4563,0,0,0,25,440.41,31.41,7.68,Not Successful
+460,Movie_460,Horror,228,190,89,67,2025,6.4,90.2,49,Warner Bros,Spanish,Pakistan,4458,0,1,1,69,702.13,425.13,153.48,Not Successful
+461,Movie_461,Adventure,21,123,84,73,2014,5.8,61.9,45,Sony,Hindi,Pakistan,2971,0,1,0,79,616.83,550.83,834.59,Not Successful
+462,Movie_462,Animation,37,87,64,83,2015,8.3,62.9,54,Universal,English,South Korea,1259,1,0,0,93,672.65,581.65,639.18,Successful
+463,Movie_463,Romance,149,182,100,74,2003,8.7,69.5,85,Universal,French,UK,2963,0,1,1,96,734.95,500.95,214.08,Successful
+464,Movie_464,Animation,145,169,42,40,2013,6.4,47.5,11,Universal,Korean,UK,1225,1,0,1,23,483.24,327.24,209.77,Not Successful
+465,Movie_465,Action,225,112,53,75,2020,9.1,57.2,13,Sony,Urdu,India,1607,0,1,0,52,583.03,345.03,144.97,Successful
+466,Movie_466,Sci-Fi,261,123,66,70,2017,5.6,75.9,47,Disney,Korean,UK,4940,1,1,1,65,700.22,392.22,127.34,Not Successful
+467,Movie_467,Comedy,204,185,75,93,2023,6.4,55.3,108,Disney,Urdu,USA,1200,1,1,1,54,508.97,196.97,63.13,Not Successful
+468,Movie_468,Animation,34,123,43,61,2001,6.7,54.1,39,Disney,Urdu,India,3546,1,0,1,68,536.35,463.35,634.73,Successful
+469,Movie_469,Romance,97,133,78,91,2019,8.6,54.7,29,Warner Bros,English,UK,3666,0,1,0,55,768.77,642.77,510.13,Successful
+470,Movie_470,Horror,254,169,48,72,2022,6.9,68.1,50,Disney,Korean,USA,1606,0,1,0,81,485.0,181.0,59.54,Not Successful
+471,Movie_471,Drama,153,155,57,44,2011,9.3,84.8,12,Warner Bros,English,Canada,986,0,0,0,53,391.51,226.51,137.28,Successful
+472,Movie_472,Action,80,149,51,55,2023,6.4,73.8,48,Lionsgate,Korean,South Korea,4478,0,0,1,98,513.84,385.84,301.44,Not Successful
+473,Movie_473,Drama,163,128,64,78,2007,7.1,94.1,43,Sony,Korean,Canada,2692,0,0,1,96,573.2,367.2,178.25,Successful
+474,Movie_474,Animation,186,184,44,94,2000,6.7,45.7,47,Lionsgate,English,South Korea,676,1,0,1,97,573.27,340.27,146.04,Successful
+475,Movie_475,Romance,167,137,79,48,2017,7.6,57.7,101,Universal,Korean,India,1958,1,0,0,34,616.19,348.19,129.92,Successful
+476,Movie_476,Romance,244,111,88,97,2023,7.8,52.2,68,Disney,Spanish,Canada,4334,1,1,1,26,870.28,558.28,178.94,Successful
+477,Movie_477,Adventure,89,149,50,82,2007,8.9,79.0,17,Netflix Studios,Spanish,USA,1468,0,0,1,64,694.68,588.68,555.36,Successful
+478,Movie_478,Horror,52,129,93,52,2006,7.6,86.0,46,Universal,Korean,USA,724,0,1,1,63,681.2,583.2,595.1,Successful
+479,Movie_479,Drama,15,115,53,72,2007,5.7,62.4,39,Disney,Korean,USA,1506,0,1,1,66,595.29,541.29,1002.39,Not Successful
+480,Movie_480,Thriller,127,136,83,91,2005,5.4,66.3,48,Netflix Studios,Hindi,UK,3803,0,1,1,69,641.95,466.95,266.83,Not Successful
+481,Movie_481,Horror,97,117,54,100,2014,5.6,49.5,47,Disney,Hindi,India,1340,0,1,0,70,651.28,507.28,352.28,Not Successful
+482,Movie_482,Romance,84,146,78,38,2002,6.3,50.3,116,Paramount,Hindi,South Korea,2267,1,1,0,60,714.69,514.69,257.35,Not Successful
+483,Movie_483,Romance,28,124,57,58,2026,5.1,71.2,49,Lionsgate,French,India,4981,0,0,0,55,450.02,373.02,484.44,Not Successful
+484,Movie_484,Romance,217,186,66,40,2017,7.0,71.3,54,Lionsgate,French,India,4211,1,1,1,39,526.59,255.59,94.31,Successful
+485,Movie_485,Thriller,54,106,90,37,2009,7.5,69.4,104,Netflix Studios,Spanish,Canada,3530,1,1,0,97,703.37,545.37,345.17,Successful
+486,Movie_486,Adventure,203,99,100,65,2008,6.9,55.6,113,Lionsgate,Spanish,UK,1988,1,1,1,46,696.22,380.22,120.32,Successful
+487,Movie_487,Comedy,144,147,98,60,2013,6.5,89.4,37,Paramount,Spanish,USA,3583,1,0,0,93,736.19,555.19,306.73,Successful
+488,Movie_488,Horror,151,185,61,74,2014,8.3,89.9,87,Disney,Hindi,South Korea,3618,0,1,0,80,821.54,583.54,245.18,Successful
+489,Movie_489,Romance,71,119,77,36,2001,5.4,64.4,97,Disney,Urdu,Canada,2466,1,1,0,38,616.15,448.15,266.76,Not Successful
+490,Movie_490,Animation,62,188,86,61,2024,5.6,45.7,65,Universal,Spanish,South Korea,3652,0,1,0,71,671.31,544.31,428.59,Not Successful
+491,Movie_491,Thriller,62,190,85,93,2005,5.3,48.2,65,Paramount,Spanish,USA,3618,1,0,0,24,399.74,272.74,214.76,Not Successful
+492,Movie_492,Horror,293,184,57,79,2016,6.0,56.3,62,Sony,Hindi,South Korea,1786,1,1,0,94,718.35,363.35,102.35,Not Successful
+493,Movie_493,Thriller,195,171,65,64,2002,7.4,66.5,111,Lionsgate,English,UK,2260,0,0,0,45,605.96,299.96,98.03,Successful
+494,Movie_494,Drama,288,117,70,52,2023,5.9,75.8,120,Netflix Studios,Urdu,UK,4506,1,1,1,96,632.99,224.99,55.14,Not Successful
+495,Movie_495,Adventure,38,111,41,62,2017,8.7,49.8,88,Disney,English,USA,2310,0,1,0,49,511.78,385.78,306.17,Successful
+496,Movie_496,Sci-Fi,259,111,64,83,2015,4.7,42.3,75,Paramount,Spanish,Canada,3638,1,0,1,25,667.99,333.99,100.0,Not Successful
+497,Movie_497,Horror,133,138,73,42,2017,8.6,87.1,37,Universal,Hindi,UK,529,0,0,0,21,436.52,266.52,156.78,Successful
+498,Movie_498,Comedy,239,170,73,76,2003,9.4,69.8,23,Lionsgate,English,UK,3113,1,0,0,99,604.99,342.99,130.91,Successful
+499,Movie_499,Animation,124,172,89,49,2021,8.6,81.5,83,Lionsgate,Korean,UK,4281,1,1,0,98,714.29,507.29,245.07,Successful
+500,Movie_500,Action,128,157,46,56,2003,7.7,77.5,118,Paramount,English,Pakistan,4869,0,1,0,98,590.93,344.93,140.22,Successful
+501,Movie_501,Animation,255,109,71,83,2021,7.6,84.1,20,Paramount,Hindi,Canada,3392,1,0,0,38,678.13,403.13,146.59,Successful
+502,Movie_502,Adventure,241,106,84,70,2007,5.5,71.1,38,Universal,Korean,UK,1610,0,1,0,58,570.35,291.35,104.43,Not Successful
+503,Movie_503,Action,272,94,47,74,2019,7.1,66.4,57,Paramount,Hindi,Pakistan,2130,1,1,1,99,531.26,202.26,61.48,Not Successful
+504,Movie_504,Horror,247,151,57,66,2022,9.2,95.7,60,Universal,Urdu,India,4529,0,1,0,86,639.8,332.8,108.4,Successful
+505,Movie_505,Adventure,260,161,73,81,2015,7.2,61.1,28,Sony,Spanish,UK,1423,1,0,0,34,508.25,220.25,76.48,Not Successful
+506,Movie_506,Thriller,181,129,75,54,2004,6.5,56.2,13,Sony,Korean,USA,1728,0,0,0,67,653.1,459.1,236.65,Successful
+507,Movie_507,Action,247,88,84,74,2022,6.8,68.1,64,Sony,English,USA,3314,0,1,0,49,496.4,185.4,59.61,Successful
+508,Movie_508,Animation,206,159,78,62,2016,6.1,86.4,17,Paramount,Korean,South Korea,2672,0,0,1,52,524.52,301.52,135.21,Not Successful
+509,Movie_509,Sci-Fi,278,133,72,37,2021,9.0,66.4,20,Paramount,French,South Korea,826,1,1,0,51,720.32,422.32,141.72,Successful
+510,Movie_510,Comedy,90,183,68,66,2016,8.4,86.9,21,Lionsgate,Urdu,UK,2534,1,0,0,78,485.69,374.69,337.56,Successful
+511,Movie_511,Drama,246,109,89,81,2000,5.6,63.9,109,Disney,French,South Korea,4421,0,1,0,76,615.05,260.05,73.25,Not Successful
+512,Movie_512,Animation,117,100,82,63,2000,8.5,86.8,44,Universal,English,Canada,4719,0,1,0,31,746.22,585.22,363.49,Successful
+513,Movie_513,Thriller,112,100,68,74,2016,6.6,68.2,114,Paramount,Urdu,UK,2721,0,0,0,26,414.21,188.21,83.28,Successful
+514,Movie_514,Drama,25,134,63,43,2002,9.5,73.2,111,Universal,Korean,South Korea,3908,1,0,0,49,724.48,588.48,432.71,Successful
+515,Movie_515,Horror,260,190,61,98,2009,8.6,93.3,110,Sony,Urdu,Pakistan,3069,0,0,0,74,638.82,268.82,72.65,Successful
+516,Movie_516,Drama,121,142,45,84,2005,5.2,52.6,71,Disney,Spanish,Pakistan,3586,0,0,1,82,577.36,385.36,200.71,Not Successful
+517,Movie_517,Action,242,107,61,55,2014,6.4,77.6,63,Sony,Korean,UK,3479,0,0,1,54,449.13,144.13,47.26,Not Successful
+518,Movie_518,Horror,176,105,44,77,2015,5.7,61.3,58,Lionsgate,Spanish,Pakistan,2089,0,0,0,86,397.48,163.48,69.86,Not Successful
+519,Movie_519,Sci-Fi,62,89,98,48,2023,5.2,45.1,44,Warner Bros,French,USA,1961,1,1,0,96,698.99,592.99,559.42,Not Successful
+520,Movie_520,Drama,168,148,83,64,2007,4.7,51.8,35,Sony,Urdu,South Korea,4144,0,0,1,29,544.83,341.83,168.39,Not Successful
+521,Movie_521,Action,137,159,89,38,2009,6.1,56.2,46,Warner Bros,Spanish,Canada,3668,0,1,0,22,665.1,482.1,263.44,Not Successful
+522,Movie_522,Thriller,224,154,70,71,2020,5.4,94.2,39,Lionsgate,Spanish,Canada,3528,1,1,0,42,570.67,307.67,116.98,Not Successful
+523,Movie_523,Sci-Fi,41,124,86,38,2015,7.3,72.3,52,Warner Bros,French,Canada,3557,1,0,0,88,621.97,528.97,568.78,Successful
+524,Movie_524,Action,150,190,57,46,2009,6.8,47.3,30,Lionsgate,Hindi,UK,3155,0,0,0,88,517.79,337.79,187.66,Successful
+525,Movie_525,Action,232,99,52,56,2025,8.9,73.2,115,Sony,English,India,3583,0,0,0,62,627.45,280.45,80.82,Successful
+526,Movie_526,Action,99,143,48,94,2010,7.2,85.5,65,Universal,Korean,South Korea,1361,0,1,1,83,524.96,360.96,220.1,Successful
+527,Movie_527,Sci-Fi,188,88,81,58,2024,7.1,65.4,42,Lionsgate,Spanish,Canada,2651,1,1,0,53,474.1,244.1,106.13,Successful
+528,Movie_528,Drama,267,151,78,63,2005,4.8,85.6,10,Warner Bros,French,Pakistan,4344,0,0,1,99,468.45,191.45,69.12,Not Successful
+529,Movie_529,Romance,83,129,99,94,2010,4.6,52.0,118,Universal,Spanish,Canada,2634,1,0,1,66,650.47,449.47,223.62,Not Successful
+530,Movie_530,Sci-Fi,226,163,68,45,2002,8.6,42.9,75,Universal,Urdu,India,3914,1,0,0,43,460.85,159.85,53.11,Successful
+531,Movie_531,Action,163,164,87,86,2000,7.4,87.1,48,Lionsgate,English,Pakistan,651,0,1,0,79,594.05,383.05,181.54,Successful
+532,Movie_532,Thriller,169,80,50,36,2002,7.3,47.5,18,Universal,Spanish,Canada,1629,1,0,1,57,461.57,274.57,146.83,Successful
+533,Movie_533,Sci-Fi,166,175,88,43,2026,4.6,75.5,6,Netflix Studios,Urdu,UK,844,1,1,0,36,591.11,419.11,243.67,Not Successful
+534,Movie_534,Drama,242,123,98,40,2002,5.9,64.3,40,Lionsgate,Korean,UK,4871,0,0,0,96,531.85,249.85,88.6,Not Successful
+535,Movie_535,Adventure,146,166,67,82,2018,5.7,62.3,117,Paramount,Urdu,Pakistan,4823,0,1,0,22,725.8,462.8,175.97,Not Successful
+536,Movie_536,Animation,298,162,99,90,2013,7.1,77.1,66,Warner Bros,French,Pakistan,2639,0,1,1,90,672.18,308.18,84.66,Successful
+537,Movie_537,Adventure,18,158,66,95,2022,5.3,96.6,73,Warner Bros,Korean,UK,524,0,0,1,89,660.7,569.7,626.04,Not Successful
+538,Movie_538,Horror,115,132,98,35,2021,7.4,95.5,95,Sony,Korean,India,1828,0,0,0,44,452.24,242.24,115.35,Successful
+539,Movie_539,Comedy,94,100,84,74,2026,5.3,77.3,23,Netflix Studios,English,UK,866,0,1,0,62,406.48,289.48,247.42,Not Successful
+540,Movie_540,Drama,232,179,80,50,2008,4.8,57.0,86,Paramount,French,Canada,1794,0,1,1,61,566.48,248.48,78.14,Not Successful
+541,Movie_541,Horror,265,124,94,91,2023,7.9,93.2,31,Paramount,Hindi,South Korea,3696,1,0,1,23,832.5,536.5,181.25,Successful
+542,Movie_542,Comedy,258,103,88,35,2009,5.4,81.5,100,Netflix Studios,Urdu,USA,2241,0,1,1,28,489.56,131.56,36.75,Not Successful
+543,Movie_543,Animation,250,174,85,70,2016,6.3,71.3,63,Disney,French,Pakistan,4467,0,0,1,74,696.36,383.36,122.48,Not Successful
+544,Movie_544,Sci-Fi,272,188,52,43,2018,8.6,41.6,16,Disney,English,UK,2927,0,1,0,46,630.22,342.22,118.83,Successful
+545,Movie_545,Romance,168,111,76,70,2010,6.0,54.3,36,Warner Bros,Hindi,South Korea,1079,0,1,1,44,563.89,359.89,176.42,Not Successful
+546,Movie_546,Thriller,200,167,80,36,2020,6.6,55.7,6,Paramount,English,USA,2238,1,0,0,45,528.89,322.89,156.74,Successful
+547,Movie_547,Romance,221,177,91,72,2026,9.4,89.3,38,Warner Bros,Urdu,Canada,1693,0,0,0,37,742.32,483.32,186.61,Successful
+548,Movie_548,Thriller,50,132,90,97,2023,7.6,45.0,85,Universal,Hindi,South Korea,4773,1,1,1,35,854.82,719.82,533.2,Successful
+549,Movie_549,Thriller,150,97,58,91,2010,7.1,74.2,26,Lionsgate,Korean,Canada,1705,1,0,0,22,394.11,218.11,123.93,Successful
+550,Movie_550,Action,77,81,47,67,2016,6.8,51.2,60,Lionsgate,Korean,Canada,804,1,1,1,23,432.76,295.76,215.88,Successful
+551,Movie_551,Comedy,114,98,59,75,2003,5.9,58.4,64,Netflix Studios,Spanish,India,733,0,0,1,90,412.66,234.66,131.83,Not Successful
+552,Movie_552,Drama,162,88,72,86,2004,9.1,54.0,15,Warner Bros,Hindi,UK,2511,1,1,0,43,595.54,418.54,236.46,Successful
+553,Movie_553,Romance,39,138,62,42,2011,5.2,51.5,27,Sony,English,UK,1393,0,1,0,39,426.83,360.83,546.71,Not Successful
+554,Movie_554,Animation,14,161,52,56,2002,7.4,87.8,20,Paramount,Korean,Pakistan,2672,1,1,1,43,637.3,603.3,1774.41,Successful
+555,Movie_555,Adventure,49,95,60,71,2011,4.8,71.9,81,Warner Bros,Hindi,USA,3361,1,0,1,26,375.63,245.63,188.95,Not Successful
+556,Movie_556,Horror,78,135,62,88,2026,5.7,93.9,120,Paramount,Hindi,Canada,4369,1,0,0,50,518.08,320.08,161.66,Not Successful
+557,Movie_557,Romance,72,85,81,68,2016,4.6,41.2,106,Lionsgate,Urdu,South Korea,922,1,1,1,95,430.66,252.66,141.94,Not Successful
+558,Movie_558,Action,53,188,68,97,2022,8.4,54.2,79,Paramount,Urdu,South Korea,2971,0,0,0,50,696.85,564.85,427.92,Successful
+559,Movie_559,Drama,74,123,44,45,2004,8.8,67.1,65,Lionsgate,Korean,Canada,4866,0,0,1,48,440.38,301.38,216.82,Successful
+560,Movie_560,Sci-Fi,124,170,60,84,2023,4.7,90.2,104,Paramount,Spanish,UK,3033,0,0,1,73,495.55,267.55,117.35,Not Successful
+561,Movie_561,Animation,189,190,59,87,2013,6.0,61.5,119,Sony,Urdu,India,2975,0,0,1,94,744.47,436.47,141.71,Not Successful
+562,Movie_562,Adventure,223,127,73,87,2006,4.7,55.8,56,Disney,Hindi,India,1713,1,1,1,46,445.25,166.25,59.59,Not Successful
+563,Movie_563,Sci-Fi,250,162,84,41,2010,5.2,69.4,77,Lionsgate,French,South Korea,4239,0,1,1,69,757.37,430.37,131.61,Not Successful
+564,Movie_564,Sci-Fi,174,178,41,79,2000,4.6,90.1,94,Warner Bros,Urdu,South Korea,3311,0,1,0,45,645.18,377.18,140.74,Not Successful
+565,Movie_565,Animation,50,175,55,48,2013,5.5,75.5,49,Universal,English,UK,2306,0,1,1,38,377.42,278.42,281.23,Not Successful
+566,Movie_566,Sci-Fi,79,158,82,67,2009,8.6,86.6,36,Warner Bros,English,India,2851,0,0,1,23,477.78,362.78,315.46,Successful
+567,Movie_567,Adventure,222,103,95,69,2004,8.1,76.9,60,Sony,English,India,2866,1,1,0,82,854.2,572.2,202.91,Successful
+568,Movie_568,Animation,201,184,69,92,2015,7.5,48.6,51,Disney,English,USA,3551,1,0,0,86,624.26,372.26,147.72,Successful
+569,Movie_569,Horror,261,176,79,81,2025,6.8,68.0,91,Disney,Urdu,Canada,3373,1,0,1,71,708.03,356.03,101.14,Successful
+570,Movie_570,Sci-Fi,146,80,97,42,2023,5.1,88.0,65,Sony,English,Pakistan,2738,1,1,1,40,668.47,457.47,216.81,Not Successful
+571,Movie_571,Thriller,121,144,64,90,2016,7.7,86.6,48,Lionsgate,French,South Korea,4857,1,0,0,42,719.29,550.29,325.62,Successful
+572,Movie_572,Horror,64,124,100,36,2019,7.2,92.1,103,Netflix Studios,Urdu,South Korea,2739,0,1,1,97,808.65,641.65,384.22,Successful
+573,Movie_573,Comedy,91,110,48,82,2001,6.6,83.1,66,Warner Bros,Korean,USA,857,0,0,1,44,462.54,305.54,194.61,Successful
+574,Movie_574,Comedy,271,156,65,49,2020,9.5,95.1,85,Paramount,Urdu,Pakistan,2195,0,0,1,51,789.4,433.4,121.74,Successful
+575,Movie_575,Drama,167,117,67,99,2008,6.4,66.9,45,Paramount,Spanish,India,1614,1,1,0,40,597.73,385.73,181.95,Not Successful
+576,Movie_576,Romance,61,129,56,99,2026,7.5,74.4,26,Disney,Hindi,South Korea,4729,0,1,0,83,733.39,646.39,742.98,Successful
+577,Movie_577,Adventure,186,152,73,72,2026,7.6,83.6,59,Universal,English,UK,2953,1,1,0,57,759.37,514.37,209.95,Successful
+578,Movie_578,Sci-Fi,87,88,52,56,2025,9.4,52.9,15,Universal,Hindi,USA,671,1,0,1,61,547.55,445.55,436.81,Successful
+579,Movie_579,Action,106,105,79,48,2000,9.5,71.7,79,Sony,French,South Korea,3328,1,1,0,61,567.87,382.87,206.96,Successful
+580,Movie_580,Animation,117,93,63,95,2015,7.7,70.0,6,Paramount,French,India,2548,0,1,1,97,708.16,585.16,475.74,Successful
+581,Movie_581,Sci-Fi,100,116,66,42,2006,8.2,80.8,116,Universal,English,South Korea,4090,0,0,1,85,707.67,491.67,227.62,Successful
+582,Movie_582,Thriller,174,120,58,73,2014,6.5,63.2,93,Universal,French,Canada,2940,1,1,0,27,515.6,248.6,93.11,Successful
+583,Movie_583,Horror,274,119,90,61,2003,5.0,45.0,74,Disney,Urdu,USA,1969,0,1,1,28,642.18,294.18,84.53,Not Successful
+584,Movie_584,Horror,24,117,86,93,2024,4.6,57.5,78,Warner Bros,Hindi,Canada,2816,0,1,1,48,565.54,463.54,454.45,Not Successful
+585,Movie_585,Drama,175,169,65,63,2018,9.1,54.8,67,Warner Bros,French,South Korea,1268,0,1,0,85,662.4,420.4,173.72,Successful
+586,Movie_586,Sci-Fi,276,129,49,100,2010,4.9,95.2,43,Disney,French,USA,3055,1,0,1,26,438.35,119.35,37.41,Not Successful
+587,Movie_587,Comedy,53,180,95,81,2013,5.2,69.8,59,Lionsgate,Urdu,UK,992,1,0,1,60,515.2,403.2,360.0,Not Successful
+588,Movie_588,Adventure,114,189,95,48,2002,7.7,88.0,6,Lionsgate,French,UK,686,0,1,1,60,678.08,558.08,465.07,Successful
+589,Movie_589,Horror,298,189,67,94,2021,7.2,49.7,35,Netflix Studios,Spanish,USA,1494,0,1,0,38,442.18,109.18,32.79,Not Successful
+590,Movie_590,Thriller,138,175,70,79,2021,9.0,51.4,111,Netflix Studios,Spanish,Pakistan,2931,0,1,1,81,804.7,555.7,223.17,Successful
+591,Movie_591,Sci-Fi,197,166,61,48,2017,5.0,82.9,31,Sony,Korean,UK,1056,0,0,0,20,520.11,292.11,128.12,Not Successful
+592,Movie_592,Animation,136,109,69,39,2005,6.3,57.6,90,Disney,English,Pakistan,1512,1,0,1,45,475.78,249.78,110.52,Not Successful
+593,Movie_593,Adventure,147,101,85,59,2007,8.0,73.9,56,Sony,Hindi,UK,1915,0,0,0,22,428.97,225.97,111.32,Successful
+594,Movie_594,Adventure,239,124,44,95,2019,6.9,49.3,91,Paramount,Urdu,USA,1212,0,1,1,91,769.07,439.07,133.05,Successful
+595,Movie_595,Sci-Fi,103,137,48,40,2021,8.4,69.9,104,Universal,Urdu,USA,3322,1,1,1,82,566.69,359.69,173.76,Successful
+596,Movie_596,Thriller,188,180,70,75,2007,8.0,64.1,118,Disney,English,UK,1727,1,1,1,39,786.68,480.68,157.08,Successful
+597,Movie_597,Comedy,288,154,89,43,2011,6.3,57.1,60,Lionsgate,Urdu,USA,3643,1,1,1,40,534.11,186.11,53.48,Not Successful
+598,Movie_598,Horror,144,189,76,47,2011,7.2,89.7,24,Universal,Korean,UK,3068,0,0,1,80,653.33,485.33,288.89,Successful
+599,Movie_599,Comedy,84,168,64,57,2002,7.6,94.2,9,Netflix Studios,Spanish,UK,1251,0,0,0,77,543.72,450.72,484.65,Successful
+600,Movie_600,Adventure,158,169,44,49,2002,5.8,85.1,115,Universal,Korean,India,4283,1,0,1,68,558.03,285.03,104.41,Not Successful
+601,Movie_601,Comedy,57,113,52,50,2024,5.0,58.8,86,Lionsgate,Hindi,Pakistan,2215,1,1,0,79,624.05,481.05,336.4,Not Successful
+602,Movie_602,Animation,113,179,53,79,2024,8.5,80.1,32,Lionsgate,Spanish,Canada,3046,1,1,1,30,459.48,314.48,216.88,Successful
+603,Movie_603,Animation,275,138,69,89,2016,4.8,91.4,7,Disney,Spanish,Canada,4333,0,1,1,52,779.36,497.36,176.37,Not Successful
+604,Movie_604,Action,266,96,78,36,2018,8.3,82.9,6,Paramount,French,South Korea,736,1,1,0,56,534.38,262.38,96.46,Successful
+605,Movie_605,Sci-Fi,67,112,82,56,2015,8.3,76.7,68,Paramount,Korean,UK,3706,0,0,1,89,758.84,623.84,462.1,Successful
+606,Movie_606,Action,40,146,99,38,2013,5.3,60.9,70,Paramount,French,Pakistan,776,1,0,0,75,556.79,446.79,406.17,Not Successful
+607,Movie_607,Adventure,42,164,49,45,2007,7.5,51.2,18,Lionsgate,Spanish,UK,1547,0,0,1,45,428.29,368.29,613.82,Successful
+608,Movie_608,Drama,217,169,91,83,2002,5.3,78.7,100,Paramount,Spanish,UK,2966,0,0,0,76,625.1,308.1,97.19,Not Successful
+609,Movie_609,Adventure,213,128,64,69,2025,5.6,79.9,108,Sony,Hindi,Canada,4324,0,0,0,35,517.23,196.23,61.13,Not Successful
+610,Movie_610,Adventure,123,122,57,54,2002,8.2,50.7,94,Paramount,Urdu,Pakistan,1322,0,1,1,76,512.55,295.55,136.2,Successful
+611,Movie_611,Action,240,127,94,64,2017,7.0,55.8,19,Netflix Studios,Hindi,India,2423,1,0,0,76,705.77,446.77,172.5,Successful
+612,Movie_612,Sci-Fi,159,89,78,50,2020,6.0,57.5,61,Lionsgate,Korean,South Korea,2079,0,0,0,35,366.99,146.99,66.81,Not Successful
+613,Movie_613,Sci-Fi,257,107,86,81,2005,8.6,47.3,98,Warner Bros,English,South Korea,4560,0,1,0,100,688.49,333.49,93.94,Successful
+614,Movie_614,Horror,255,122,93,84,2016,6.4,72.0,97,Disney,English,Pakistan,1148,1,1,1,69,555.25,203.25,57.74,Not Successful
+615,Movie_615,Horror,90,176,52,77,2022,9.2,71.9,24,Universal,Korean,UK,1622,1,0,1,36,436.56,322.56,282.95,Successful
+616,Movie_616,Horror,200,170,97,46,2018,7.1,46.7,118,Disney,English,UK,4904,1,1,1,30,708.89,390.89,122.92,Successful
+617,Movie_617,Comedy,158,182,94,73,2026,4.5,61.1,72,Universal,Spanish,USA,4314,0,1,0,94,710.11,480.11,208.74,Not Successful
+618,Movie_618,Drama,50,106,66,82,2018,6.3,97.8,119,Warner Bros,Korean,USA,850,0,0,1,98,607.97,438.97,259.75,Not Successful
+619,Movie_619,Thriller,194,107,78,36,2021,6.2,59.1,100,Sony,French,USA,3643,0,1,1,90,607.98,313.98,106.8,Not Successful
+620,Movie_620,Drama,148,171,92,59,2018,5.2,40.4,44,Sony,Urdu,UK,4761,0,0,1,41,529.34,337.34,175.7,Not Successful
+621,Movie_621,Action,114,97,44,72,2001,5.8,65.6,84,Paramount,Korean,South Korea,1475,1,1,0,82,559.67,361.67,182.66,Not Successful
+622,Movie_622,Thriller,193,176,84,83,2006,8.1,95.6,112,Universal,English,Canada,3468,0,0,0,63,856.74,551.74,180.9,Successful
+623,Movie_623,Adventure,77,135,41,53,2010,8.7,80.3,16,Paramount,Urdu,South Korea,1397,1,0,1,62,493.23,400.23,430.35,Successful
+624,Movie_624,Drama,146,136,44,66,2003,6.9,43.5,62,Netflix Studios,Spanish,Pakistan,1056,0,1,0,44,523.68,315.68,151.77,Successful
+625,Movie_625,Drama,22,153,77,62,2002,5.0,60.9,107,Sony,English,Pakistan,1574,1,1,0,63,454.3,325.3,252.17,Not Successful
+626,Movie_626,Adventure,95,126,76,60,2017,8.5,96.5,22,Sony,Urdu,India,3036,0,0,0,27,552.17,435.17,371.94,Successful
+627,Movie_627,Adventure,208,97,75,92,2026,4.9,84.9,110,Paramount,Urdu,Pakistan,3993,1,0,0,59,666.3,348.3,109.53,Not Successful
+628,Movie_628,Comedy,124,107,67,55,2002,9.1,85.1,119,Disney,Korean,UK,2439,1,1,0,46,698.75,455.75,187.55,Successful
+629,Movie_629,Action,157,170,99,35,2026,5.2,93.2,119,Universal,French,UK,4716,1,0,1,65,806.3,530.3,192.14,Not Successful
+630,Movie_630,Animation,95,87,53,36,2014,6.5,50.4,62,Sony,Spanish,Pakistan,2502,0,0,0,43,482.83,325.83,207.54,Successful
+631,Movie_631,Comedy,66,110,77,67,2018,7.5,43.6,15,Sony,Korean,South Korea,3214,0,1,1,39,571.39,490.39,605.42,Successful
+632,Movie_632,Drama,188,89,67,97,2021,9.0,76.7,44,Warner Bros,English,Pakistan,2504,0,1,0,66,599.61,367.61,158.45,Successful
+633,Movie_633,Comedy,14,154,40,76,2004,6.5,97.4,33,Netflix Studios,Korean,UK,4493,1,1,1,86,511.09,464.09,987.43,Successful
+634,Movie_634,Romance,169,94,49,74,2017,4.8,67.4,6,Paramount,Spanish,Pakistan,1508,0,1,1,34,552.43,377.43,215.67,Not Successful
+635,Movie_635,Horror,140,168,77,98,2012,7.6,51.3,43,Sony,Hindi,Pakistan,2539,0,0,1,84,519.65,336.65,183.96,Successful
+636,Movie_636,Romance,256,143,62,100,2025,5.2,47.3,87,Warner Bros,Hindi,India,3780,0,1,0,79,500.29,157.29,45.86,Not Successful
+637,Movie_637,Thriller,269,123,76,54,2010,7.9,49.0,58,Netflix Studios,Korean,Canada,1696,1,0,0,63,594.21,267.21,81.72,Successful
+638,Movie_638,Comedy,230,93,89,70,2013,6.7,57.1,73,Warner Bros,Korean,USA,1340,0,0,1,95,491.06,188.06,62.07,Successful
+639,Movie_639,Action,141,80,43,77,2021,5.3,86.7,86,Warner Bros,Urdu,USA,2616,1,1,0,96,450.57,223.57,98.49,Not Successful
+640,Movie_640,Adventure,203,151,73,46,2004,4.8,59.7,69,Netflix Studios,Hindi,India,2551,0,1,0,38,411.88,139.88,51.43,Not Successful
+641,Movie_641,Sci-Fi,287,164,92,36,2001,7.0,80.3,111,Universal,Urdu,South Korea,3689,0,1,1,73,586.14,188.14,47.27,Successful
+642,Movie_642,Adventure,270,116,55,39,2002,6.4,58.7,68,Sony,Urdu,India,3616,1,1,0,73,475.57,137.57,40.7,Not Successful
+643,Movie_643,Action,25,163,48,71,2000,7.1,92.0,32,Paramount,Hindi,South Korea,2292,0,0,0,45,590.37,533.37,935.74,Successful
+644,Movie_644,Action,179,183,87,40,2009,8.4,57.7,26,Lionsgate,Spanish,UK,3467,0,1,1,84,732.8,527.8,257.46,Successful
+645,Movie_645,Comedy,210,140,57,69,2019,7.3,96.1,28,Netflix Studios,French,South Korea,526,1,1,0,95,712.58,474.58,199.4,Successful
+646,Movie_646,Horror,131,111,83,37,2013,8.0,77.6,9,Netflix Studios,Urdu,Canada,2909,0,0,0,38,651.33,511.33,365.24,Successful
+647,Movie_647,Thriller,91,178,74,77,2011,5.9,78.9,73,Disney,Korean,Canada,4033,1,1,1,28,726.5,562.5,342.99,Not Successful
+648,Movie_648,Horror,228,99,91,37,2014,5.9,73.1,69,Warner Bros,French,Canada,3510,0,0,0,32,608.45,311.45,104.87,Not Successful
+649,Movie_649,Action,203,113,83,87,2004,6.9,84.1,22,Lionsgate,Korean,South Korea,2397,1,0,1,78,734.99,509.99,226.66,Successful
+650,Movie_650,Drama,115,102,66,59,2017,6.6,51.5,80,Paramount,Spanish,South Korea,3592,0,1,1,75,738.36,543.36,278.65,Successful
+651,Movie_651,Drama,76,105,44,51,2018,9.3,52.7,62,Lionsgate,Hindi,South Korea,3521,1,1,0,86,621.3,483.3,350.22,Successful
+652,Movie_652,Animation,134,97,59,43,2003,9.0,44.1,120,Netflix Studios,Korean,Canada,4728,1,0,1,40,693.83,439.83,173.16,Successful
+653,Movie_653,Action,120,81,54,54,2000,6.1,76.6,101,Universal,Korean,South Korea,736,0,0,1,68,473.24,252.24,114.14,Not Successful
+654,Movie_654,Horror,247,168,79,41,2001,5.7,69.5,61,Warner Bros,Korean,Canada,1832,0,1,1,21,638.69,330.69,107.37,Not Successful
+655,Movie_655,Romance,29,177,57,46,2018,4.8,86.8,113,Sony,French,South Korea,1435,1,1,0,59,498.71,356.71,251.2,Not Successful
+656,Movie_656,Horror,44,151,51,88,2017,8.9,51.4,113,Paramount,English,Canada,3159,0,1,0,81,714.58,557.58,355.15,Successful
+657,Movie_657,Action,17,146,79,98,2006,5.2,81.0,51,Paramount,Hindi,India,515,0,1,0,71,585.45,517.45,760.96,Not Successful
+658,Movie_658,Sci-Fi,273,178,92,39,2002,4.6,95.2,54,Universal,Hindi,Pakistan,4132,1,1,1,56,706.83,379.83,116.16,Not Successful
+659,Movie_659,Adventure,175,182,43,56,2007,8.5,87.6,67,Disney,English,India,3710,1,1,1,54,592.05,350.05,144.65,Successful
+660,Movie_660,Romance,117,82,56,54,2008,8.2,84.4,37,Universal,Hindi,South Korea,1795,1,1,0,28,508.92,354.92,230.47,Successful
+661,Movie_661,Horror,193,152,47,65,2011,5.3,44.8,114,Sony,Hindi,USA,2647,1,1,1,96,631.83,324.83,105.81,Not Successful
+662,Movie_662,Animation,88,93,98,35,2017,9.5,87.9,69,Disney,French,South Korea,997,0,0,1,52,630.26,473.26,301.44,Successful
+663,Movie_663,Horror,202,135,78,38,2017,9.5,49.5,73,Warner Bros,Hindi,Pakistan,2042,0,0,0,72,564.04,289.04,105.11,Successful
+664,Movie_664,Comedy,280,106,89,35,2019,6.2,77.3,98,Netflix Studios,English,South Korea,1028,1,0,1,72,754.27,376.27,99.54,Not Successful
+665,Movie_665,Comedy,131,179,63,70,2002,8.6,54.1,69,Paramount,Spanish,India,632,1,0,1,82,732.33,532.33,266.17,Successful
+666,Movie_666,Comedy,185,98,68,87,2003,4.6,46.7,27,Netflix Studios,English,South Korea,4684,1,0,1,63,569.21,357.21,168.5,Not Successful
+667,Movie_667,Drama,182,80,59,62,2021,9.2,80.5,59,Lionsgate,Korean,Pakistan,1401,1,0,1,27,642.36,401.36,166.54,Successful
+668,Movie_668,Animation,56,106,60,70,2020,5.5,78.1,93,Netflix Studios,Urdu,Pakistan,2831,0,1,0,75,442.15,293.15,196.74,Not Successful
+669,Movie_669,Sci-Fi,196,121,96,93,2012,5.8,74.6,85,Paramount,Spanish,Canada,3417,1,1,0,66,597.8,316.8,112.74,Not Successful
+670,Movie_670,Horror,55,150,66,67,2025,8.4,51.4,113,Disney,English,USA,918,1,0,1,54,447.02,279.02,166.08,Successful
+671,Movie_671,Animation,280,124,42,36,2025,6.5,83.6,84,Universal,Hindi,South Korea,4184,1,1,1,96,810.03,446.03,122.54,Successful
+672,Movie_672,Romance,22,174,49,51,2026,6.8,68.0,100,Lionsgate,Korean,India,3587,0,0,0,32,382.59,260.59,213.6,Successful
+673,Movie_673,Sci-Fi,185,97,67,53,2025,6.2,95.2,11,Warner Bros,Urdu,UK,4290,0,1,0,22,503.09,307.09,156.68,Not Successful
+674,Movie_674,Animation,147,173,82,38,2022,7.0,66.0,83,Paramount,French,Pakistan,2798,1,0,0,62,671.68,441.68,192.03,Successful
+675,Movie_675,Horror,11,139,87,40,2005,6.5,71.1,78,Netflix Studios,Hindi,UK,2679,1,1,1,24,482.66,393.66,442.31,Successful
+676,Movie_676,Animation,139,114,53,55,2023,5.6,70.9,10,Universal,French,UK,3646,1,0,1,33,600.86,451.86,303.26,Not Successful
+677,Movie_677,Action,254,138,86,85,2021,6.3,96.9,85,Lionsgate,Hindi,UK,1884,0,0,1,98,698.96,359.96,106.18,Not Successful
+678,Movie_678,Action,260,129,52,44,2004,6.3,67.3,58,Paramount,Hindi,Canada,2658,1,0,0,97,495.15,177.15,55.71,Not Successful
+679,Movie_679,Sci-Fi,293,178,52,55,2016,6.0,45.2,60,Paramount,Hindi,Pakistan,3516,1,0,0,46,500.27,147.27,41.72,Not Successful
+680,Movie_680,Animation,265,87,44,40,2017,7.9,96.4,41,Universal,Urdu,India,2730,1,0,0,68,617.09,311.09,101.66,Successful
+681,Movie_681,Thriller,219,162,53,75,2022,6.1,96.9,88,Universal,English,Canada,3361,1,1,1,42,654.19,347.19,113.09,Not Successful
+682,Movie_682,Comedy,94,127,45,88,2004,8.1,55.8,86,Disney,Spanish,Canada,1533,0,1,0,56,541.55,361.55,200.86,Successful
+683,Movie_683,Horror,297,168,67,64,2005,5.3,53.0,60,Sony,Urdu,UK,3474,0,0,0,78,584.21,227.21,63.64,Not Successful
+684,Movie_684,Action,26,143,74,63,2015,5.0,95.4,101,Sony,French,India,4527,1,0,1,38,503.96,376.96,296.82,Not Successful
+685,Movie_685,Comedy,239,108,88,68,2010,5.4,62.7,68,Lionsgate,English,India,3291,1,1,1,65,831.98,524.98,171.0,Not Successful
+686,Movie_686,Sci-Fi,205,157,60,99,2009,5.6,74.7,15,Sony,Hindi,Pakistan,1386,1,0,1,71,517.97,297.97,135.44,Not Successful
+687,Movie_687,Comedy,157,90,55,55,2003,6.3,41.6,73,Universal,French,Pakistan,2106,1,0,0,100,491.27,261.27,113.6,Not Successful
+688,Movie_688,Thriller,60,140,63,71,2008,6.4,83.3,85,Lionsgate,Spanish,Pakistan,667,1,0,0,57,601.8,456.8,315.03,Not Successful
+689,Movie_689,Sci-Fi,296,159,97,88,2015,5.8,68.2,29,Disney,Korean,UK,3680,0,0,0,93,818.52,493.52,151.85,Not Successful
+690,Movie_690,Drama,216,184,56,92,2015,6.4,49.9,95,Netflix Studios,English,USA,2182,1,1,1,67,515.39,204.39,65.72,Not Successful
+691,Movie_691,Romance,243,160,83,67,2015,5.0,63.1,74,Warner Bros,Korean,Canada,3453,0,1,0,46,700.45,383.45,120.96,Not Successful
+692,Movie_692,Adventure,147,177,99,78,2019,4.7,42.8,102,Sony,Hindi,Canada,2933,0,0,1,75,589.17,340.17,136.61,Not Successful
+693,Movie_693,Romance,233,87,72,49,2021,7.4,81.6,7,Paramount,Korean,Pakistan,2382,0,0,1,82,454.47,214.47,89.36,Not Successful
+694,Movie_694,Animation,28,93,71,89,2010,5.0,40.9,59,Paramount,Spanish,India,3265,1,1,0,100,444.84,357.84,411.31,Not Successful
+695,Movie_695,Adventure,221,152,45,53,2005,9.1,58.2,112,Sony,Hindi,UK,2903,1,0,1,97,631.25,298.25,89.56,Successful
+696,Movie_696,Drama,19,147,93,39,2014,6.8,42.3,18,Disney,Urdu,Canada,2580,0,1,1,22,398.25,361.25,976.35,Successful
+697,Movie_697,Animation,249,170,97,67,2021,8.4,70.3,10,Sony,Spanish,India,4582,0,0,1,37,823.35,564.35,217.9,Successful
+698,Movie_698,Adventure,218,157,60,72,2014,9.4,59.1,95,Disney,Urdu,Pakistan,4234,0,0,0,40,610.47,297.47,95.04,Successful
+699,Movie_699,Animation,30,94,80,43,2020,7.0,87.6,21,Warner Bros,Spanish,USA,666,0,0,1,48,427.26,376.26,737.76,Successful
+700,Movie_700,Animation,256,97,73,52,2021,8.9,63.4,25,Paramount,French,South Korea,4741,1,1,0,53,591.56,310.56,110.52,Successful
+701,Movie_701,Romance,175,170,89,55,2020,5.3,42.2,118,Universal,Korean,Pakistan,1977,1,0,0,29,568.49,275.49,94.02,Not Successful
+702,Movie_702,Sci-Fi,20,149,50,85,2022,7.6,90.1,31,Warner Bros,English,Pakistan,1920,0,1,1,65,686.42,635.42,1245.92,Successful
+703,Movie_703,Drama,128,114,49,56,2014,5.1,46.8,118,Universal,French,Pakistan,3006,1,1,0,38,609.05,363.05,147.58,Not Successful
+704,Movie_704,Horror,279,178,91,86,2013,9.4,81.6,20,Sony,Urdu,India,2954,0,1,1,48,695.56,396.56,132.63,Successful
+705,Movie_705,Adventure,94,103,55,70,2009,5.4,74.8,78,Universal,Hindi,USA,1265,0,0,1,84,564.49,392.49,228.19,Not Successful
+706,Movie_706,Action,46,179,49,94,2014,9.3,73.1,37,Sony,French,South Korea,3645,1,1,0,57,777.2,694.2,836.39,Successful
+707,Movie_707,Sci-Fi,270,82,77,88,2026,5.1,61.7,116,Universal,Hindi,India,3678,1,1,0,46,820.45,434.45,112.55,Not Successful
+708,Movie_708,Horror,161,89,67,99,2019,6.6,76.4,29,Netflix Studios,Spanish,Canada,4259,0,1,0,71,562.14,372.14,195.86,Successful
+709,Movie_709,Drama,139,143,58,90,2008,5.7,72.4,114,Lionsgate,English,USA,3693,1,1,0,66,471.7,218.7,86.44,Not Successful
+710,Movie_710,Thriller,178,113,98,41,2013,7.4,89.9,113,Paramount,English,UK,4193,0,0,0,29,540.52,249.52,85.75,Successful
+711,Movie_711,Sci-Fi,68,82,55,45,2000,6.6,58.2,102,Warner Bros,English,South Korea,4650,1,0,0,23,622.57,452.57,266.22,Successful
+712,Movie_712,Action,288,95,71,93,2025,4.5,62.4,97,Lionsgate,English,Pakistan,2780,1,1,1,52,794.04,409.04,106.24,Not Successful
+713,Movie_713,Animation,144,161,85,44,2011,8.0,75.7,76,Netflix Studios,Urdu,USA,2807,1,0,0,38,464.91,244.91,111.32,Successful
+714,Movie_714,Horror,175,133,89,41,2026,6.3,77.2,57,Disney,French,Canada,1842,1,1,0,69,651.57,419.57,180.85,Not Successful
+715,Movie_715,Animation,256,97,66,36,2017,5.8,69.0,85,Netflix Studios,French,India,738,1,1,1,98,618.73,277.73,81.45,Not Successful
+716,Movie_716,Adventure,239,163,69,76,2025,8.7,81.2,28,Warner Bros,Hindi,Pakistan,2407,1,0,0,84,535.33,268.33,100.5,Successful
+717,Movie_717,Romance,62,172,55,98,2005,9.3,49.7,11,Sony,French,USA,4484,0,0,0,85,592.68,519.68,711.89,Successful
+718,Movie_718,Romance,237,132,77,66,2007,4.8,73.5,6,Disney,Urdu,USA,4579,0,1,1,35,694.43,451.43,185.77,Not Successful
+719,Movie_719,Romance,172,85,40,40,2026,8.8,67.5,67,Disney,Korean,Pakistan,2897,1,0,1,97,774.7,535.7,224.14,Successful
+720,Movie_720,Horror,267,101,100,43,2007,9.5,87.0,29,Sony,Spanish,USA,3207,1,0,0,87,606.12,310.12,104.77,Successful
+721,Movie_721,Romance,46,138,67,36,2009,5.4,81.4,27,Disney,Korean,USA,3629,1,0,0,47,586.93,513.93,704.01,Not Successful
+722,Movie_722,Horror,60,115,53,44,2019,8.8,72.0,55,Netflix Studios,Hindi,India,3639,0,0,1,80,466.73,351.73,305.85,Successful
+723,Movie_723,Horror,221,128,76,35,2000,6.3,95.9,113,Lionsgate,Hindi,UK,4831,1,0,1,22,748.38,414.38,124.07,Not Successful
+724,Movie_724,Horror,136,81,69,77,2022,5.7,73.1,61,Netflix Studios,Korean,South Korea,2083,0,1,1,61,449.01,252.01,127.92,Not Successful
+725,Movie_725,Sci-Fi,95,189,94,36,2020,5.4,66.9,62,Sony,Spanish,Pakistan,818,0,1,1,84,564.35,407.35,259.46,Not Successful
+726,Movie_726,Drama,188,168,94,83,2008,8.7,45.5,15,Warner Bros,French,UK,3951,0,0,1,95,545.12,342.12,168.53,Successful
+727,Movie_727,Action,136,144,71,80,2017,8.3,43.9,29,Warner Bros,French,Pakistan,4940,0,1,0,33,564.26,399.26,241.98,Successful
+728,Movie_728,Sci-Fi,288,135,95,35,2000,6.9,71.0,42,Paramount,Korean,Canada,2677,0,0,0,31,711.7,381.7,115.67,Successful
+729,Movie_729,Adventure,296,109,71,76,2013,8.1,85.8,88,Disney,Urdu,Canada,902,0,1,0,73,763.45,379.45,98.82,Successful
+730,Movie_730,Adventure,279,162,83,67,2010,4.7,81.8,10,Sony,Korean,South Korea,2262,1,0,0,61,461.88,172.88,59.82,Not Successful
+731,Movie_731,Animation,148,153,42,40,2018,4.9,70.1,14,Netflix Studios,Spanish,Pakistan,1496,1,0,0,85,438.43,276.43,170.64,Not Successful
+732,Movie_732,Comedy,300,128,77,59,2023,8.0,79.9,21,Disney,Korean,USA,4552,0,0,0,53,565.13,244.13,76.05,Not Successful
+733,Movie_733,Romance,246,111,74,61,2003,6.2,48.8,113,Netflix Studios,French,UK,2387,1,1,1,92,710.72,351.72,97.97,Not Successful
+734,Movie_734,Drama,102,83,69,42,2019,5.2,95.7,40,Paramount,Spanish,South Korea,4306,0,1,1,56,671.08,529.08,372.59,Not Successful
+735,Movie_735,Adventure,22,124,53,85,2006,9.5,48.7,59,Disney,Urdu,Canada,764,1,0,1,22,521.56,440.56,543.9,Successful
+736,Movie_736,Adventure,77,185,44,55,2007,5.4,49.6,99,Sony,French,USA,2557,0,1,1,47,534.53,358.53,203.71,Not Successful
+737,Movie_737,Sci-Fi,48,86,47,94,2025,4.6,65.9,29,Disney,Spanish,USA,4525,1,1,1,29,527.75,450.75,585.39,Not Successful
+738,Movie_738,Thriller,208,157,54,57,2017,5.0,85.3,22,Universal,French,Pakistan,3630,0,0,0,33,467.01,237.01,103.05,Not Successful
+739,Movie_739,Action,294,165,42,36,2026,7.1,63.5,37,Paramount,English,South Korea,4380,0,0,1,39,550.79,219.79,66.4,Not Successful
+740,Movie_740,Romance,227,137,62,62,2001,5.5,72.4,77,Netflix Studios,English,India,1286,1,0,1,31,596.49,292.49,96.21,Not Successful
+741,Movie_741,Sci-Fi,104,172,63,87,2017,8.3,86.7,102,Sony,Urdu,USA,3287,1,0,1,50,807.62,601.62,292.05,Successful
+742,Movie_742,Thriller,218,113,77,78,2014,8.0,72.1,114,Universal,Hindi,USA,970,1,0,0,57,545.29,213.29,64.24,Successful
+743,Movie_743,Sci-Fi,103,136,59,48,2023,4.6,84.7,61,Disney,Korean,India,3875,0,0,1,60,508.3,344.3,209.94,Not Successful
+744,Movie_744,Thriller,61,163,42,89,2002,7.3,46.4,75,Universal,French,India,3661,1,0,0,90,699.16,563.16,414.09,Successful
+745,Movie_745,Animation,122,158,92,53,2023,7.8,42.9,73,Lionsgate,Korean,Canada,773,0,0,0,48,442.09,247.09,126.71,Successful
+746,Movie_746,Sci-Fi,156,184,55,37,2017,8.3,62.8,10,Netflix Studios,French,India,507,1,0,0,65,544.48,378.48,228.0,Successful
+747,Movie_747,Romance,28,113,49,58,2024,5.3,54.7,19,Netflix Studios,French,India,4845,0,1,0,78,490.26,443.26,943.11,Not Successful
+748,Movie_748,Animation,78,88,53,46,2025,7.7,60.4,50,Disney,Korean,USA,4663,0,0,0,58,564.66,436.66,341.14,Successful
+749,Movie_749,Horror,195,100,82,49,2006,6.0,87.8,64,Paramount,Hindi,Pakistan,4933,1,1,1,39,783.72,524.72,202.59,Not Successful
+750,Movie_750,Thriller,208,159,92,68,2022,8.1,73.9,41,Warner Bros,Spanish,South Korea,3037,1,0,0,98,863.29,614.29,246.7,Successful
+751,Movie_751,Sci-Fi,79,145,74,87,2015,5.4,88.7,57,Netflix Studios,Korean,Canada,1922,1,1,1,63,595.0,459.0,337.5,Not Successful
+752,Movie_752,Drama,78,132,77,89,2006,8.6,95.4,49,Warner Bros,English,Canada,2895,1,0,1,78,670.75,543.75,428.15,Successful
+753,Movie_753,Horror,280,120,42,100,2008,9.5,93.0,113,Netflix Studios,Hindi,USA,3843,1,1,1,81,799.78,406.78,103.51,Successful
+754,Movie_754,Drama,251,163,87,54,2012,6.1,81.5,94,Universal,Korean,USA,3526,0,0,1,34,539.6,194.6,56.41,Not Successful
+755,Movie_755,Thriller,201,182,65,57,2008,6.4,89.1,46,Lionsgate,French,Pakistan,2181,1,1,1,99,513.64,266.64,107.95,Not Successful
+756,Movie_756,Adventure,155,140,92,57,2013,5.1,64.3,53,Lionsgate,Spanish,Canada,3526,1,1,0,41,696.1,488.1,234.66,Not Successful
+757,Movie_757,Horror,257,188,99,54,2009,4.6,68.2,71,Disney,Spanish,India,3275,1,0,0,85,644.5,316.5,96.49,Not Successful
+758,Movie_758,Animation,79,129,73,41,2014,5.1,92.3,116,Netflix Studios,Korean,UK,4436,0,0,0,48,455.4,260.4,133.54,Not Successful
+759,Movie_759,Horror,232,104,42,52,2021,7.5,70.0,64,Lionsgate,Hindi,South Korea,4535,0,0,0,36,533.24,237.24,80.15,Successful
+760,Movie_760,Romance,12,122,77,93,2000,6.2,52.8,12,Warner Bros,French,India,1863,0,0,1,56,504.99,480.99,2004.13,Not Successful
+761,Movie_761,Horror,71,152,93,75,2026,6.2,77.6,116,Paramount,Spanish,USA,3484,1,0,0,70,669.94,482.94,258.26,Not Successful
+762,Movie_762,Adventure,108,164,50,43,2013,7.2,67.2,83,Netflix Studios,Korean,India,1843,1,0,1,59,541.75,350.75,183.64,Successful
+763,Movie_763,Adventure,225,158,83,49,2014,6.5,83.3,95,Universal,French,Canada,1819,1,0,0,64,449.05,129.05,40.33,Not Successful
+764,Movie_764,Thriller,99,118,93,99,2016,6.0,61.3,73,Disney,Korean,USA,3828,1,1,0,72,520.47,348.47,202.6,Not Successful
+765,Movie_765,Thriller,107,175,97,37,2012,6.9,74.1,7,Lionsgate,English,South Korea,1143,1,0,1,67,619.47,505.47,443.39,Successful
+766,Movie_766,Adventure,76,185,83,97,2007,5.3,71.2,73,Lionsgate,Spanish,South Korea,4071,1,0,1,95,517.17,368.17,247.09,Not Successful
+767,Movie_767,Action,11,173,70,50,2000,5.0,87.5,99,Universal,Urdu,South Korea,2551,1,1,1,38,569.59,459.59,417.81,Not Successful
+768,Movie_768,Comedy,22,118,67,70,2000,6.3,93.7,38,Universal,English,Canada,2336,0,1,0,66,570.33,510.33,850.55,Not Successful
+769,Movie_769,Animation,200,133,82,85,2015,5.7,92.2,15,Paramount,Korean,South Korea,1343,1,1,1,86,536.77,321.77,149.66,Not Successful
+770,Movie_770,Thriller,21,143,45,94,2021,6.0,85.3,88,Paramount,English,Canada,2671,1,0,1,91,615.93,506.93,465.07,Not Successful
+771,Movie_771,Action,139,176,41,44,2011,4.7,54.9,111,Netflix Studios,English,South Korea,881,1,0,0,71,379.54,129.54,51.82,Not Successful
+772,Movie_772,Thriller,135,186,69,81,2015,7.9,46.2,111,Disney,Spanish,South Korea,3427,1,1,0,87,851.05,605.05,245.96,Successful
+773,Movie_773,Horror,192,181,51,90,2003,9.3,96.4,95,Netflix Studios,Hindi,Pakistan,566,1,0,0,70,616.44,329.44,114.79,Successful
+774,Movie_774,Sci-Fi,218,138,91,84,2011,6.1,78.3,119,Netflix Studios,Hindi,Pakistan,1573,1,1,1,79,795.78,458.78,136.14,Not Successful
+775,Movie_775,Animation,87,98,62,88,2011,6.4,69.9,107,Disney,Hindi,USA,3716,0,0,0,100,584.05,390.05,201.06,Not Successful
+776,Movie_776,Animation,237,130,84,65,2005,7.6,70.9,58,Paramount,English,UK,3697,0,0,1,87,706.0,411.0,139.32,Successful
+777,Movie_777,Sci-Fi,168,97,54,83,2012,5.3,59.7,29,Paramount,English,India,4843,1,1,0,24,662.85,465.85,236.47,Not Successful
+778,Movie_778,Thriller,51,143,88,74,2011,6.3,94.4,64,Sony,French,USA,3887,0,0,1,35,701.39,586.39,509.9,Not Successful
+779,Movie_779,Animation,119,190,73,62,2020,7.8,55.0,110,Warner Bros,Urdu,UK,2522,1,1,1,75,620.7,391.7,171.05,Successful
+780,Movie_780,Animation,226,84,67,63,2005,9.5,86.6,17,Warner Bros,French,Canada,1922,1,0,1,26,684.84,441.84,181.83,Successful
+781,Movie_781,Sci-Fi,243,185,60,49,2001,4.8,76.6,102,Lionsgate,English,India,2862,1,0,1,52,678.27,333.27,96.6,Not Successful
+782,Movie_782,Thriller,151,164,54,44,2008,8.1,88.2,60,Warner Bros,Korean,USA,3312,0,0,1,92,633.63,422.63,200.3,Successful
+783,Movie_783,Comedy,199,190,96,60,2016,8.4,66.2,23,Netflix Studios,Korean,Pakistan,1279,0,0,0,92,692.45,470.45,211.91,Successful
+784,Movie_784,Romance,264,102,90,54,2008,7.4,42.2,68,Netflix Studios,Korean,USA,4841,0,1,0,24,673.23,341.23,102.78,Successful
+785,Movie_785,Drama,166,181,57,38,2008,9.0,91.5,111,Lionsgate,Korean,USA,1709,0,0,1,21,529.43,252.43,91.13,Successful
+786,Movie_786,Thriller,13,82,84,84,2026,8.2,63.0,31,Universal,Korean,Pakistan,2686,0,0,1,32,504.33,460.33,1046.2,Successful
+787,Movie_787,Animation,274,123,83,75,2002,5.0,67.0,50,Universal,French,Canada,3449,0,0,0,95,587.88,263.88,81.44,Not Successful
+788,Movie_788,Adventure,220,173,40,53,2021,8.2,63.9,35,Disney,Urdu,South Korea,2284,1,1,0,47,418.78,163.78,64.23,Not Successful
+789,Movie_789,Thriller,300,179,85,44,2007,5.6,73.9,54,Universal,English,India,2857,1,1,1,55,523.87,169.87,47.99,Not Successful
+790,Movie_790,Sci-Fi,83,146,83,38,2004,7.0,85.8,35,Disney,Hindi,UK,3318,0,1,0,80,655.55,537.55,455.55,Successful
+791,Movie_791,Animation,218,120,78,74,2019,5.1,58.7,16,Sony,Hindi,Pakistan,4110,1,0,1,68,743.67,509.67,217.81,Not Successful
+792,Movie_792,Comedy,210,154,56,68,2005,4.6,89.1,79,Universal,English,South Korea,3306,0,0,1,49,523.43,234.43,81.12,Not Successful
+793,Movie_793,Adventure,97,175,82,92,2023,9.2,90.2,41,Netflix Studios,Korean,Pakistan,1711,0,0,1,85,630.0,492.0,356.52,Successful
+794,Movie_794,Horror,247,136,73,38,2013,7.4,83.5,117,Lionsgate,Hindi,UK,503,1,0,1,39,717.84,353.84,97.21,Successful
+795,Movie_795,Sci-Fi,203,188,81,84,2022,5.8,50.4,72,Paramount,French,India,959,1,1,0,96,763.44,488.44,177.61,Not Successful
+796,Movie_796,Action,199,179,59,95,2025,5.0,85.9,92,Paramount,Spanish,USA,2519,0,1,0,96,782.63,491.63,168.95,Not Successful
+797,Movie_797,Animation,110,94,76,88,2023,5.1,81.2,113,Warner Bros,Spanish,USA,2301,0,1,1,71,714.69,491.69,220.49,Not Successful
+798,Movie_798,Romance,195,129,54,55,2020,7.8,51.3,8,Lionsgate,English,UK,851,1,0,1,43,628.47,425.47,209.59,Successful
+799,Movie_799,Romance,38,143,97,59,2001,7.9,47.6,120,Lionsgate,Urdu,South Korea,4337,0,0,0,67,587.22,429.22,271.66,Successful
+800,Movie_800,Comedy,184,188,78,96,2020,6.1,58.5,76,Universal,Urdu,Canada,4745,1,1,1,38,602.56,342.56,131.75,Not Successful
+801,Movie_801,Thriller,25,164,63,100,2021,8.3,80.3,29,Warner Bros,Spanish,Pakistan,3124,1,1,0,22,715.7,661.7,1225.37,Successful
+802,Movie_802,Animation,199,186,94,42,2018,8.8,54.4,47,Netflix Studios,Korean,Pakistan,2923,0,1,1,69,642.91,396.91,161.35,Successful
+803,Movie_803,Thriller,58,103,70,69,2013,6.3,77.2,83,Sony,Hindi,Pakistan,4532,1,1,1,54,725.25,584.25,414.36,Not Successful
+804,Movie_804,Thriller,116,94,100,71,2025,6.9,92.6,93,Lionsgate,French,USA,815,1,1,1,72,554.72,345.72,165.42,Successful
+805,Movie_805,Thriller,28,142,87,54,2002,4.7,62.6,17,Disney,Hindi,Pakistan,2214,1,0,1,73,547.15,502.15,1115.89,Not Successful
+806,Movie_806,Action,69,159,86,69,2021,7.6,64.3,13,Universal,English,Canada,2344,0,1,1,78,603.06,521.06,635.44,Successful
+807,Movie_807,Action,94,169,49,40,2014,6.8,59.4,12,Lionsgate,English,UK,1621,1,0,0,89,445.32,339.32,320.11,Successful
+808,Movie_808,Comedy,199,116,47,76,2006,5.2,48.3,106,Universal,Korean,Canada,1308,1,1,1,32,480.27,175.27,57.47,Not Successful
+809,Movie_809,Action,143,160,58,99,2006,6.5,53.3,34,Lionsgate,Korean,Pakistan,3112,0,1,0,91,733.4,556.4,314.35,Successful
+810,Movie_810,Action,142,148,77,85,2002,5.3,92.3,92,Netflix Studios,English,USA,4065,1,1,1,99,749.47,515.47,220.29,Not Successful
+811,Movie_811,Thriller,21,91,58,38,2004,7.8,62.0,62,Sony,French,UK,3522,0,1,0,24,384.4,301.4,363.13,Successful
+812,Movie_812,Adventure,63,94,62,85,2022,9.3,58.6,99,Paramount,French,India,4606,0,0,0,68,559.68,397.68,245.48,Successful
+813,Movie_813,Drama,82,141,45,47,2023,9.3,69.7,7,Disney,English,Canada,2999,1,0,0,98,733.4,644.4,724.04,Successful
+814,Movie_814,Comedy,130,145,58,63,2010,8.1,87.3,32,Lionsgate,French,South Korea,3430,1,1,0,42,542.07,380.07,234.61,Successful
+815,Movie_815,Romance,191,188,86,100,2001,8.2,91.7,82,Warner Bros,French,Canada,2235,0,0,1,52,557.63,284.63,104.26,Successful
+816,Movie_816,Horror,148,173,66,76,2021,8.9,40.7,13,Lionsgate,Korean,Pakistan,3230,1,0,1,62,491.04,330.04,204.99,Successful
+817,Movie_817,Horror,136,179,64,66,2001,7.4,62.5,17,Sony,Spanish,Canada,4693,0,1,1,51,522.11,369.11,241.25,Successful
+818,Movie_818,Animation,278,85,90,67,2013,7.3,91.5,7,Paramount,Hindi,UK,3645,1,0,0,97,716.44,431.44,151.38,Successful
+819,Movie_819,Adventure,276,153,47,66,2010,6.5,74.4,52,Sony,English,India,3429,0,1,1,63,651.24,323.24,98.55,Successful
+820,Movie_820,Sci-Fi,52,179,53,66,2022,9.2,80.8,111,Universal,Korean,UK,2529,0,0,1,72,478.18,315.18,193.36,Successful
+821,Movie_821,Action,108,138,53,78,2022,8.9,73.4,63,Lionsgate,Urdu,South Korea,1815,0,0,1,76,630.98,459.98,268.99,Successful
+822,Movie_822,Adventure,296,120,69,81,2026,7.2,58.2,55,Universal,English,Pakistan,1803,1,1,1,54,803.14,452.14,128.81,Successful
+823,Movie_823,Horror,225,161,52,52,2019,8.5,72.0,21,Lionsgate,English,South Korea,3343,1,0,1,88,610.64,364.64,148.23,Successful
+824,Movie_824,Adventure,164,146,83,45,2016,7.0,71.0,50,Sony,Urdu,South Korea,3284,1,1,1,34,635.17,421.17,196.81,Successful
+825,Movie_825,Thriller,196,81,69,60,2013,9.5,83.7,49,Universal,English,Pakistan,1604,1,1,0,54,751.21,506.21,206.62,Successful
+826,Movie_826,Adventure,244,82,58,74,2002,5.8,63.2,20,Netflix Studios,Urdu,USA,3071,0,1,1,39,537.76,273.76,103.7,Not Successful
+827,Movie_827,Thriller,76,97,84,53,2016,7.1,40.4,62,Warner Bros,French,India,4482,0,0,1,41,447.17,309.17,224.04,Successful
+828,Movie_828,Thriller,294,185,94,57,2026,8.9,81.2,19,Netflix Studios,French,Canada,3529,1,0,1,20,734.08,421.08,134.53,Successful
+829,Movie_829,Adventure,237,165,88,82,2012,4.7,96.2,119,Warner Bros,English,UK,1879,1,1,0,67,657.9,301.9,84.8,Not Successful
+830,Movie_830,Romance,203,145,41,63,2004,6.5,88.4,111,Lionsgate,French,India,4624,0,0,1,54,712.54,398.54,126.92,Successful
+831,Movie_831,Drama,121,156,59,61,2021,8.9,74.2,99,Paramount,French,UK,1065,0,0,1,38,590.6,370.6,168.45,Successful
+832,Movie_832,Sci-Fi,130,186,47,63,2016,8.0,67.6,85,Warner Bros,Hindi,South Korea,3191,0,0,1,71,541.58,326.58,151.9,Successful
+833,Movie_833,Comedy,237,131,77,69,2022,5.4,89.9,68,Paramount,Hindi,India,4387,1,0,0,41,470.48,165.48,54.26,Not Successful
+834,Movie_834,Comedy,47,174,57,70,2026,8.8,85.5,5,Universal,Urdu,USA,1282,0,0,1,76,472.2,420.2,808.08,Successful
+835,Movie_835,Thriller,66,132,55,63,2023,6.9,82.4,18,Paramount,Urdu,UK,2214,1,0,1,34,404.11,320.11,381.08,Successful
+836,Movie_836,Drama,243,138,94,61,2004,4.8,44.3,103,Paramount,Spanish,India,2431,0,0,1,54,585.99,239.99,69.36,Not Successful
+837,Movie_837,Drama,29,166,73,76,2021,7.2,58.4,73,Netflix Studios,Hindi,Canada,4975,1,0,0,31,614.0,512.0,501.96,Successful
+838,Movie_838,Sci-Fi,121,124,59,68,2003,9.4,70.5,17,Universal,English,UK,748,1,0,1,45,478.09,340.09,246.44,Successful
+839,Movie_839,Drama,139,174,47,40,2009,4.6,75.8,8,Warner Bros,Hindi,UK,4028,0,0,1,41,404.48,257.48,175.16,Not Successful
+840,Movie_840,Horror,97,101,61,64,2001,4.7,81.6,101,Warner Bros,Hindi,USA,1276,1,0,1,65,513.52,315.52,159.35,Not Successful
+841,Movie_841,Animation,31,170,77,98,2018,9.0,73.2,17,Netflix Studios,Urdu,Pakistan,2702,0,0,0,78,727.65,679.65,1415.94,Successful
+842,Movie_842,Drama,136,187,88,91,2024,7.6,53.3,77,Paramount,Spanish,USA,2654,1,1,0,52,548.57,335.57,157.54,Successful
+843,Movie_843,Comedy,15,87,41,89,2018,6.4,63.7,23,Paramount,Spanish,India,1103,1,1,1,35,349.6,311.6,820.0,Not Successful
+844,Movie_844,Thriller,66,108,48,49,2024,6.7,82.6,9,Warner Bros,Urdu,UK,3242,1,1,0,25,390.48,315.48,420.64,Successful
+845,Movie_845,Comedy,105,178,56,61,2007,4.5,75.1,85,Paramount,English,Canada,3761,1,0,0,91,409.42,219.42,115.48,Not Successful
+846,Movie_846,Romance,159,136,70,79,2003,7.2,54.2,39,Lionsgate,Hindi,South Korea,772,0,1,1,65,550.92,352.92,178.24,Successful
+847,Movie_847,Thriller,145,188,41,75,2003,5.3,96.0,114,Disney,Urdu,Canada,1582,0,1,0,43,445.51,186.51,72.01,Not Successful
+848,Movie_848,Drama,263,88,98,84,2010,5.3,83.7,33,Paramount,Urdu,Canada,1440,0,1,0,87,719.3,423.3,143.01,Not Successful
+849,Movie_849,Sci-Fi,94,156,55,35,2007,6.8,63.8,67,Lionsgate,English,UK,702,0,1,1,91,500.86,339.86,211.09,Successful
+850,Movie_850,Horror,123,103,100,54,2005,7.0,52.2,52,Paramount,Korean,South Korea,518,0,0,1,34,579.91,404.91,231.38,Successful
+851,Movie_851,Comedy,25,82,77,99,2015,4.9,56.5,55,Universal,Hindi,South Korea,4126,1,1,1,76,517.3,437.3,546.62,Not Successful
+852,Movie_852,Horror,220,182,100,81,2007,5.4,61.3,71,Lionsgate,Spanish,Pakistan,4161,0,1,1,50,701.83,410.83,141.18,Not Successful
+853,Movie_853,Animation,179,155,61,77,2001,4.5,74.5,30,Sony,Hindi,India,1237,1,1,1,69,500.6,291.6,139.52,Not Successful
+854,Movie_854,Thriller,127,169,75,36,2012,5.3,54.9,59,Paramount,French,South Korea,1847,0,1,1,58,380.02,194.02,104.31,Not Successful
+855,Movie_855,Adventure,129,155,97,55,2007,7.1,78.0,94,Universal,Hindi,USA,4706,0,0,1,34,756.11,533.11,239.06,Successful
+856,Movie_856,Action,59,180,63,80,2017,7.0,94.0,36,Universal,Spanish,UK,2197,1,0,1,40,572.19,477.19,502.31,Successful
+857,Movie_857,Adventure,56,107,100,100,2001,8.2,55.7,47,Universal,Hindi,South Korea,598,1,0,1,83,576.19,473.19,459.41,Successful
+858,Movie_858,Adventure,149,162,88,53,2019,9.4,90.6,34,Netflix Studios,French,South Korea,3256,0,1,0,69,547.25,364.25,199.04,Successful
+859,Movie_859,Animation,234,106,66,80,2014,5.4,90.7,25,Paramount,Urdu,Pakistan,1335,1,0,1,55,475.42,216.42,83.56,Not Successful
+860,Movie_860,Drama,64,125,95,38,2024,6.0,46.9,24,Paramount,English,India,4067,0,0,1,56,477.75,389.75,442.9,Not Successful
+861,Movie_861,Horror,45,106,98,61,2025,6.8,46.0,65,Sony,English,UK,4680,0,0,0,25,512.51,402.51,365.92,Successful
+862,Movie_862,Thriller,70,138,48,52,2009,6.1,89.7,31,Warner Bros,Korean,India,1720,1,1,1,93,503.41,402.41,398.43,Not Successful
+863,Movie_863,Action,175,102,75,71,2024,7.9,70.9,118,Netflix Studios,Hindi,Canada,1056,1,0,1,29,511.72,218.72,74.65,Successful
+864,Movie_864,Comedy,232,90,98,48,2001,9.2,78.4,119,Warner Bros,Hindi,UK,3181,1,1,0,84,585.66,234.66,66.85,Successful
+865,Movie_865,Adventure,104,105,53,61,2012,5.9,45.7,53,Disney,Spanish,USA,2816,1,0,0,57,380.42,223.42,142.31,Not Successful
+866,Movie_866,Sci-Fi,48,95,60,45,2021,7.4,75.2,57,Netflix Studios,Hindi,USA,2749,0,0,1,55,456.21,351.21,334.49,Successful
+867,Movie_867,Romance,176,102,94,99,2016,8.8,58.6,6,Warner Bros,English,India,3774,1,1,0,75,602.77,420.77,231.19,Successful
+868,Movie_868,Thriller,85,131,71,95,2021,7.7,94.6,67,Sony,Urdu,India,4116,0,1,0,99,599.68,447.68,294.53,Successful
+869,Movie_869,Drama,251,164,98,64,2015,6.3,76.7,84,Universal,English,India,3742,1,1,0,84,900.96,565.96,168.94,Not Successful
+870,Movie_870,Comedy,171,138,91,99,2001,5.5,56.4,52,Sony,Spanish,Canada,1172,1,1,1,49,676.33,453.33,203.29,Not Successful
+871,Movie_871,Comedy,255,102,58,60,2002,5.3,92.4,22,Warner Bros,Korean,Pakistan,2141,0,0,1,69,639.62,362.62,130.91,Not Successful
+872,Movie_872,Adventure,53,114,95,86,2016,7.9,64.6,89,Universal,Spanish,UK,3477,0,1,1,58,541.12,399.12,281.07,Successful
+873,Movie_873,Romance,62,136,82,81,2000,7.1,81.0,109,Disney,English,South Korea,2581,1,0,0,68,604.35,433.35,253.42,Successful
+874,Movie_874,Sci-Fi,295,154,64,76,2022,9.3,65.6,42,Netflix Studios,Hindi,India,1802,0,0,0,29,687.59,350.59,104.03,Successful
+875,Movie_875,Romance,61,149,70,42,2002,8.9,90.5,119,Lionsgate,Korean,South Korea,1280,1,0,1,61,493.79,313.79,174.33,Successful
+876,Movie_876,Romance,39,154,55,38,2022,6.3,79.0,113,Sony,Spanish,UK,2650,1,0,1,41,493.66,341.66,224.78,Not Successful
+877,Movie_877,Romance,28,126,66,93,2014,6.6,75.7,107,Paramount,French,South Korea,3910,1,0,0,31,494.94,359.94,266.62,Successful
+878,Movie_878,Thriller,82,169,46,40,2018,7.6,73.9,120,Universal,English,UK,2683,1,1,1,51,460.98,258.98,128.21,Successful
+879,Movie_879,Animation,274,170,81,74,2012,6.5,61.1,96,Disney,Korean,USA,732,0,1,1,45,486.6,116.6,31.51,Not Successful
+880,Movie_880,Drama,220,122,49,87,2001,7.9,62.6,115,Universal,Spanish,South Korea,3662,1,1,1,32,666.87,331.87,99.07,Successful
+881,Movie_881,Sci-Fi,34,105,100,40,2009,9.0,89.2,93,Sony,English,India,586,1,0,1,87,755.97,628.97,495.25,Successful
+882,Movie_882,Action,142,129,54,67,2007,6.4,41.3,79,Disney,Spanish,Pakistan,3916,1,0,1,86,562.31,341.31,154.44,Not Successful
+883,Movie_883,Action,219,147,91,100,2016,7.7,80.8,112,Disney,English,Canada,4494,0,1,1,96,980.39,649.39,196.19,Successful
+884,Movie_884,Action,158,145,77,69,2015,8.8,47.3,71,Lionsgate,French,Canada,1096,1,0,1,57,495.09,266.09,116.2,Successful
+885,Movie_885,Thriller,122,177,43,67,2021,9.1,41.0,98,Lionsgate,Spanish,Canada,1916,0,1,1,39,588.76,368.76,167.62,Successful
+886,Movie_886,Horror,192,159,53,96,2001,9.2,49.0,21,Paramount,Spanish,USA,2687,1,1,1,84,614.21,401.21,188.36,Successful
+887,Movie_887,Adventure,35,112,98,87,2018,9.3,56.7,34,Warner Bros,Spanish,UK,3129,0,1,1,84,706.86,637.86,924.43,Successful
+888,Movie_888,Action,212,118,53,62,2006,8.1,49.8,47,Disney,Hindi,Canada,4054,0,1,0,98,655.17,396.17,152.96,Successful
+889,Movie_889,Comedy,162,159,84,75,2024,4.6,40.1,38,Netflix Studios,Spanish,Canada,4207,1,0,1,58,693.91,493.91,246.95,Not Successful
+890,Movie_890,Thriller,100,185,68,53,2005,7.8,48.5,20,Warner Bros,English,Pakistan,2593,1,1,1,60,586.92,466.92,389.1,Successful
+891,Movie_891,Animation,109,124,67,43,2019,6.2,40.6,33,Universal,Hindi,UK,4699,1,0,0,61,508.56,366.56,258.14,Not Successful
+892,Movie_892,Drama,145,117,77,85,2015,5.3,51.4,75,Warner Bros,French,South Korea,2957,0,1,0,44,484.83,264.83,120.38,Not Successful
+893,Movie_893,Horror,93,137,42,59,2013,6.1,71.8,29,Disney,Hindi,Pakistan,1494,0,1,0,43,337.01,215.01,176.24,Not Successful
+894,Movie_894,Adventure,157,89,53,39,2020,8.4,80.5,6,Disney,Hindi,USA,1205,1,0,1,21,501.87,338.87,207.9,Successful
+895,Movie_895,Horror,97,127,72,63,2008,8.1,74.5,43,Disney,Urdu,South Korea,2812,0,1,0,29,684.3,544.3,388.79,Successful
+896,Movie_896,Action,163,139,88,53,2008,5.1,69.1,14,Paramount,French,USA,1655,1,0,0,23,380.2,203.2,114.8,Not Successful
+897,Movie_897,Adventure,23,148,90,99,2012,7.8,68.4,78,Disney,English,UK,1741,1,1,0,95,509.24,408.24,404.2,Successful
+898,Movie_898,Sci-Fi,282,96,43,65,2022,7.3,74.9,60,Disney,Urdu,UK,3417,1,0,1,89,536.22,194.22,56.79,Not Successful
+899,Movie_899,Drama,278,120,46,92,2026,6.9,55.7,59,Sony,Korean,India,3478,0,1,0,49,477.94,140.94,41.82,Not Successful
+900,Movie_900,Comedy,224,163,54,46,2009,7.5,72.6,18,Lionsgate,Korean,South Korea,1156,0,0,0,24,360.57,118.57,49.0,Not Successful
+901,Movie_901,Romance,297,150,97,67,2004,6.9,43.3,12,Disney,Hindi,South Korea,4673,1,1,1,86,736.38,427.38,138.31,Successful
+902,Movie_902,Comedy,234,132,77,45,2014,4.6,57.4,92,Disney,Urdu,India,1501,1,0,1,100,583.61,257.61,79.02,Not Successful
+903,Movie_903,Sci-Fi,66,169,63,35,2005,5.6,43.1,50,Paramount,English,UK,3688,1,0,1,75,587.35,471.35,406.34,Not Successful
+904,Movie_904,Comedy,289,149,98,80,2025,7.4,86.1,55,Netflix Studios,Urdu,Pakistan,3897,0,1,0,29,671.71,327.71,95.26,Successful
+905,Movie_905,Comedy,99,173,71,98,2015,7.3,70.4,77,Disney,English,UK,3431,0,1,0,42,550.32,374.32,212.68,Successful
+906,Movie_906,Horror,153,132,40,42,2024,7.9,97.3,87,Paramount,Hindi,USA,3658,1,1,0,42,438.95,198.95,82.9,Successful
+907,Movie_907,Romance,50,133,88,47,2010,8.0,70.9,119,Sony,English,Pakistan,998,1,0,1,96,520.32,351.32,207.88,Successful
+908,Movie_908,Animation,65,167,80,47,2008,8.7,41.3,95,Lionsgate,Urdu,South Korea,4149,0,0,0,60,740.26,580.26,362.66,Successful
+909,Movie_909,Thriller,11,183,68,53,2021,6.4,47.6,38,Sony,Korean,Pakistan,2473,1,1,1,49,523.63,474.63,968.63,Not Successful
+910,Movie_910,Animation,13,106,79,53,2018,5.5,66.3,21,Sony,English,Pakistan,955,0,1,1,87,617.65,583.65,1716.62,Not Successful
+911,Movie_911,Drama,94,86,40,94,2025,6.9,96.9,64,Universal,Spanish,India,4214,0,1,0,56,535.52,377.52,238.94,Successful
+912,Movie_912,Horror,233,183,80,53,2013,9.4,43.7,110,Paramount,Hindi,USA,4577,0,1,0,21,609.8,266.8,77.78,Successful
+913,Movie_913,Animation,228,102,78,42,2022,8.0,69.1,18,Paramount,Korean,UK,1010,1,1,1,86,592.86,346.86,141.0,Successful
+914,Movie_914,Drama,195,187,48,75,2020,8.7,59.4,113,Lionsgate,French,South Korea,4117,0,0,0,60,706.44,398.44,129.36,Successful
+915,Movie_915,Sci-Fi,18,146,62,95,2003,5.6,56.0,120,Disney,English,Canada,630,0,0,0,92,556.64,418.64,303.36,Not Successful
+916,Movie_916,Thriller,65,101,69,55,2015,7.6,96.1,59,Netflix Studios,Urdu,Canada,1862,1,1,1,50,739.2,615.2,496.13,Successful
+917,Movie_917,Comedy,24,189,71,94,2015,8.6,97.8,79,Disney,Urdu,South Korea,1968,0,1,0,89,748.81,645.81,627.0,Successful
+918,Movie_918,Thriller,28,186,58,40,2006,7.2,65.6,118,Universal,French,India,4615,1,0,1,28,472.22,326.22,223.44,Successful
+919,Movie_919,Drama,78,150,46,38,2000,7.2,80.2,29,Warner Bros,Urdu,Canada,1715,1,0,1,40,576.88,469.88,439.14,Successful
+920,Movie_920,Animation,122,93,77,63,2017,5.6,68.2,119,Paramount,Urdu,Pakistan,3033,0,0,0,75,532.23,291.23,120.84,Not Successful
+921,Movie_921,Sci-Fi,62,136,77,64,2007,6.0,83.3,80,Lionsgate,French,UK,4161,1,1,0,73,705.99,563.99,397.18,Not Successful
+922,Movie_922,Horror,290,140,89,55,2018,5.3,52.2,5,Paramount,French,Canada,3841,1,0,1,98,757.43,462.43,156.76,Not Successful
+923,Movie_923,Action,295,99,52,53,2020,6.1,75.1,45,Netflix Studios,Korean,USA,3315,1,1,0,86,601.49,261.49,76.91,Not Successful
+924,Movie_924,Action,154,85,80,90,2002,4.6,84.5,100,Lionsgate,French,USA,3514,1,0,1,35,586.43,332.43,130.88,Not Successful
+925,Movie_925,Action,93,119,40,83,2002,5.3,74.0,107,Sony,Urdu,USA,1446,1,1,1,89,447.11,247.11,123.56,Not Successful
+926,Movie_926,Drama,203,89,71,44,2025,9.2,88.4,13,Netflix Studios,Hindi,UK,2647,1,1,1,76,515.37,299.37,138.6,Successful
+927,Movie_927,Action,175,108,48,61,2020,7.3,44.4,6,Lionsgate,Urdu,Pakistan,1119,1,1,1,41,464.75,283.75,156.77,Successful
+928,Movie_928,Drama,125,153,97,41,2000,7.0,96.9,77,Universal,French,India,1997,0,1,1,75,596.25,394.25,195.17,Successful
+929,Movie_929,Thriller,146,160,79,61,2006,8.6,96.6,115,Disney,Hindi,Canada,2679,1,1,1,32,655.37,394.37,151.1,Successful
+930,Movie_930,Animation,182,128,98,84,2017,5.6,70.7,80,Netflix Studios,Hindi,Pakistan,2065,0,0,1,79,541.66,279.66,106.74,Not Successful
+931,Movie_931,Romance,167,172,64,65,2022,5.2,90.1,75,Netflix Studios,French,South Korea,4128,0,1,0,90,515.44,273.44,112.99,Not Successful
+932,Movie_932,Sci-Fi,102,93,86,70,2016,6.4,42.5,93,Warner Bros,French,Canada,4007,0,0,0,87,472.77,277.77,142.45,Not Successful
+933,Movie_933,Animation,42,144,97,62,2003,5.7,88.7,77,Disney,Spanish,USA,3266,1,1,0,75,671.06,552.06,463.92,Not Successful
+934,Movie_934,Drama,190,158,97,73,2013,5.4,77.1,43,Netflix Studios,Urdu,Canada,3049,0,0,1,56,443.89,210.89,90.51,Not Successful
+935,Movie_935,Sci-Fi,53,152,53,100,2019,5.9,84.0,59,Sony,English,Pakistan,2869,1,0,1,50,673.21,561.21,501.08,Not Successful
+936,Movie_936,Animation,184,99,59,80,2015,8.9,92.2,51,Universal,French,South Korea,3231,0,1,0,44,729.4,494.4,210.38,Successful
+937,Movie_937,Thriller,41,93,57,81,2010,6.9,89.9,98,Paramount,English,UK,3877,1,0,1,31,646.22,507.22,364.91,Successful
+938,Movie_938,Thriller,191,146,70,81,2012,6.2,84.9,16,Paramount,Spanish,UK,4976,0,0,1,22,502.59,295.59,142.8,Not Successful
+939,Movie_939,Romance,38,94,41,62,2002,6.8,61.4,119,Lionsgate,Spanish,India,2092,1,1,0,52,562.63,405.63,258.36,Successful
+940,Movie_940,Adventure,221,121,62,85,2017,7.8,62.5,81,Netflix Studios,Spanish,South Korea,4031,0,1,1,30,614.47,312.47,103.47,Successful
+941,Movie_941,Animation,155,129,64,69,2024,5.0,74.8,120,Netflix Studios,Urdu,Pakistan,2522,0,0,1,84,539.03,264.03,96.01,Not Successful
+942,Movie_942,Drama,201,158,44,48,2005,8.5,59.2,69,Warner Bros,English,UK,1519,1,1,0,23,558.85,288.85,106.98,Successful
+943,Movie_943,Horror,52,178,84,79,2000,7.4,64.7,91,Disney,Spanish,South Korea,2813,0,0,1,28,470.43,327.43,228.97,Successful
+944,Movie_944,Adventure,184,124,67,58,2023,9.4,60.7,98,Lionsgate,English,South Korea,1158,1,1,0,77,775.05,493.05,174.84,Successful
+945,Movie_945,Drama,218,149,53,66,2023,8.3,79.7,32,Paramount,English,Pakistan,4521,1,0,1,49,690.25,440.25,176.1,Successful
+946,Movie_946,Comedy,220,80,42,91,2015,7.7,89.8,116,Lionsgate,Hindi,Canada,3255,0,0,1,47,680.8,344.8,102.62,Successful
+947,Movie_947,Animation,76,132,89,100,2026,7.1,63.0,116,Paramount,Korean,USA,3271,0,1,1,55,837.31,645.31,336.1,Successful
+948,Movie_948,Drama,84,146,62,42,2010,8.7,79.5,37,Universal,Korean,UK,2989,1,0,0,64,696.8,575.8,475.87,Successful
+949,Movie_949,Adventure,65,96,73,43,2021,7.5,53.2,20,Paramount,Urdu,UK,2871,1,0,0,40,530.32,445.32,523.91,Successful
+950,Movie_950,Adventure,208,85,85,78,2016,5.7,60.9,14,Disney,English,USA,3832,0,0,1,83,479.65,257.65,116.06,Not Successful
+951,Movie_951,Drama,44,172,63,88,2007,6.0,51.3,75,Sony,Urdu,India,977,0,0,1,24,567.31,448.31,376.73,Not Successful
+952,Movie_952,Action,237,153,98,37,2019,6.1,46.5,75,Warner Bros,Spanish,USA,2242,1,1,1,61,497.52,185.52,59.46,Not Successful
+953,Movie_953,Action,187,119,50,87,2023,4.5,49.8,68,Disney,French,USA,1674,0,1,0,44,500.19,245.19,96.15,Not Successful
+954,Movie_954,Horror,87,147,42,94,2012,6.7,89.4,104,Netflix Studios,Korean,South Korea,2917,1,0,0,100,770.2,579.2,303.25,Successful
+955,Movie_955,Comedy,251,156,97,72,2006,5.9,57.6,19,Netflix Studios,Urdu,USA,4696,0,1,1,50,599.33,329.33,121.97,Not Successful
+956,Movie_956,Action,262,182,81,37,2025,5.4,62.7,8,Sony,English,Canada,1912,0,1,1,78,438.56,168.56,62.43,Not Successful
+957,Movie_957,Adventure,217,138,55,41,2008,5.4,47.5,115,Sony,Urdu,USA,2940,1,0,0,90,711.67,379.67,114.36,Not Successful
+958,Movie_958,Romance,252,149,75,55,2019,5.8,61.5,40,Netflix Studios,French,Pakistan,3870,1,1,0,97,824.69,532.69,182.43,Not Successful
+959,Movie_959,Horror,135,91,74,78,2016,7.3,83.5,91,Disney,Spanish,UK,4621,0,0,1,86,578.36,352.36,155.91,Successful
+960,Movie_960,Adventure,121,159,55,49,2007,7.0,68.9,33,Sony,English,USA,1395,0,0,1,86,551.68,397.68,258.23,Successful
+961,Movie_961,Romance,137,144,57,78,2013,8.3,55.5,5,Sony,English,USA,3263,1,1,0,40,493.24,351.24,247.35,Successful
+962,Movie_962,Animation,35,111,57,52,2003,6.4,46.0,66,Sony,Spanish,USA,2294,1,1,0,86,422.99,321.99,318.8,Not Successful
+963,Movie_963,Action,196,128,42,58,2011,7.1,86.7,114,Paramount,Spanish,Canada,3833,0,0,0,64,653.01,343.01,110.65,Successful
+964,Movie_964,Thriller,292,179,77,66,2021,7.0,45.1,12,Sony,Urdu,Pakistan,3844,1,1,0,69,772.82,468.82,154.22,Successful
+965,Movie_965,Drama,184,106,93,35,2010,8.2,85.9,30,Universal,Spanish,South Korea,3997,0,0,1,26,600.41,386.41,180.57,Successful
+966,Movie_966,Adventure,161,180,40,43,2010,6.4,80.3,43,Universal,Hindi,USA,1339,0,1,0,96,622.39,418.39,205.09,Not Successful
+967,Movie_967,Thriller,131,162,50,92,2000,8.0,45.3,98,Netflix Studios,Hindi,UK,3256,1,0,0,43,703.82,474.82,207.34,Successful
+968,Movie_968,Adventure,214,190,65,96,2022,9.0,73.0,106,Netflix Studios,Spanish,USA,2867,1,1,1,76,917.58,597.58,186.74,Successful
+969,Movie_969,Animation,229,151,41,42,2018,8.5,60.5,77,Warner Bros,Korean,Canada,3972,1,0,0,21,432.43,126.43,41.32,Not Successful
+970,Movie_970,Comedy,168,101,51,61,2026,8.4,90.4,80,Netflix Studios,Spanish,India,569,0,0,1,94,665.62,417.62,168.4,Successful
+971,Movie_971,Comedy,250,96,96,83,2005,6.6,63.0,117,Lionsgate,Urdu,South Korea,696,0,1,0,39,760.98,393.98,107.35,Successful
+972,Movie_972,Action,152,159,86,84,2020,8.6,71.7,15,Sony,Korean,India,4937,0,1,1,85,673.52,506.52,303.31,Successful
+973,Movie_973,Horror,228,116,97,87,2006,8.8,89.7,42,Disney,French,South Korea,735,0,1,0,63,682.52,412.52,152.79,Successful
+974,Movie_974,Romance,37,110,57,88,2024,6.1,86.4,6,Universal,Urdu,South Korea,1031,0,1,0,67,566.8,523.8,1218.14,Not Successful
+975,Movie_975,Sci-Fi,105,165,92,56,2014,8.0,78.4,116,Lionsgate,Spanish,South Korea,4464,0,0,0,89,833.24,612.24,277.03,Successful
+976,Movie_976,Adventure,291,90,82,100,2014,8.8,51.6,28,Warner Bros,French,USA,3205,0,0,1,28,731.17,412.17,129.21,Successful
+977,Movie_977,Thriller,133,155,57,40,2012,7.8,49.6,109,Universal,Korean,South Korea,1788,0,0,0,48,500.28,258.28,106.73,Successful
+978,Movie_978,Comedy,152,158,46,60,2008,9.3,90.9,60,Paramount,Korean,Canada,1367,1,1,1,52,699.72,487.72,230.06,Successful
+979,Movie_979,Comedy,22,132,100,47,2025,5.3,42.7,95,Paramount,Urdu,USA,4528,1,0,1,20,514.34,397.34,339.61,Not Successful
+980,Movie_980,Horror,191,113,92,53,2022,9.0,67.0,21,Sony,Spanish,South Korea,1723,0,0,1,27,493.34,281.34,132.71,Successful
+981,Movie_981,Action,50,96,82,66,2010,6.4,56.9,108,Universal,English,Canada,3209,0,1,0,26,639.46,481.46,304.72,Not Successful
+982,Movie_982,Adventure,221,159,92,44,2013,8.3,57.7,102,Sony,Hindi,Canada,2190,1,0,0,95,679.59,356.59,110.4,Successful
+983,Movie_983,Drama,101,117,67,83,2024,8.6,42.3,49,Paramount,French,India,4723,0,1,1,96,571.52,421.52,281.01,Successful
+984,Movie_984,Drama,245,84,68,51,2008,9.1,41.3,77,Disney,Urdu,India,2849,1,1,0,25,642.46,320.46,99.52,Successful
+985,Movie_985,Romance,182,137,69,98,2011,8.2,93.1,90,Paramount,Korean,India,4094,1,0,1,25,536.45,264.45,97.22,Successful
+986,Movie_986,Horror,81,183,67,62,2017,9.0,93.3,66,Lionsgate,Korean,UK,3840,0,1,1,80,693.41,546.41,371.71,Successful
+987,Movie_987,Drama,48,101,96,80,2001,9.1,54.7,43,Warner Bros,Korean,Canada,1019,1,0,0,94,550.57,459.57,505.02,Successful
+988,Movie_988,Action,161,152,62,66,2013,6.6,65.9,54,Universal,Hindi,Pakistan,3761,0,0,1,89,552.97,337.97,157.2,Successful
+989,Movie_989,Romance,255,188,87,99,2026,7.7,77.6,14,Disney,Hindi,Canada,4107,1,0,1,77,559.5,290.5,107.99,Successful
+990,Movie_990,Sci-Fi,146,164,95,81,2002,4.5,68.2,26,Paramount,French,India,1080,1,0,1,85,577.67,405.67,235.85,Not Successful
+991,Movie_991,Horror,186,135,100,89,2001,7.3,41.1,54,Universal,English,USA,2184,1,1,1,26,792.21,552.21,230.09,Successful
+992,Movie_992,Adventure,158,130,100,84,2000,9.4,95.8,10,Universal,Spanish,Pakistan,2670,0,1,1,89,602.19,434.19,258.45,Successful
+993,Movie_993,Comedy,288,162,92,90,2020,6.8,95.5,6,Disney,Urdu,India,4145,1,1,1,87,734.09,440.09,149.69,Successful
+994,Movie_994,Sci-Fi,122,97,89,68,2014,5.9,97.6,78,Sony,Spanish,Pakistan,4956,1,1,0,92,654.98,454.98,227.49,Not Successful
+995,Movie_995,Sci-Fi,111,93,75,80,2021,5.0,41.1,98,Universal,Urdu,India,4497,1,0,1,29,614.15,405.15,193.85,Not Successful
+996,Movie_996,Comedy,108,126,95,36,2023,6.0,88.1,78,Netflix Studios,Korean,USA,4270,0,1,1,54,609.43,423.43,227.65,Not Successful
+997,Movie_997,Romance,247,174,68,41,2023,6.5,82.4,103,Disney,Korean,USA,1321,1,1,0,37,483.07,133.07,38.02,Not Successful
+998,Movie_998,Comedy,133,82,75,46,2014,6.5,69.0,34,Universal,Spanish,India,2806,1,1,1,93,619.59,452.59,271.01,Successful
+999,Movie_999,Thriller,33,190,63,49,2015,9.1,76.5,51,Paramount,English,South Korea,4869,1,1,1,53,712.52,628.52,748.24,Successful
+1000,Movie_1000,Comedy,158,158,66,63,2005,5.5,56.3,34,Disney,English,India,2279,0,1,1,86,516.87,324.87,169.2,Not Successful

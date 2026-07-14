@@ -1,0 +1,11 @@
+Movie_ID,Title,Genre,Budget_Million_USD,Runtime_Minutes,Cast_Popularity,Director_Popularity,Release_Year,Audience_Rating,Critic_Rating,Marketing_Million_USD,Production_Company,Language,Country,Screens,Sequel,Franchise,Holiday_Release,Streaming_Hype,Revenue_Million_USD,Profit_Million_USD,ROI_Percent,Success,Success_Label,Movie_Age,Predicted_Success
+612,Movie_612,7,159,89,78,50,2020,6.0,57.5,61,1,3,3,2079,0,0,0,35,366.99,146.99,66.81,Not Successful,0,6,Not Successful
+683,Movie_683,5,297,168,67,64,2005,5.3,53.0,60,4,5,4,3474,0,0,0,78,584.21,227.21,63.64,Not Successful,0,21,Not Successful
+657,Movie_657,0,17,146,79,98,2006,5.2,81.0,51,3,2,1,515,0,1,0,71,585.45,517.45,760.96,Not Successful,0,20,Not Successful
+415,Movie_415,2,266,88,42,82,2010,9.3,70.7,37,1,4,5,724,1,0,1,38,460.52,157.52,51.99,Not Successful,0,16,Not Successful
+692,Movie_692,1,147,177,99,78,2019,4.7,42.8,102,4,2,0,2933,0,0,1,75,589.17,340.17,136.61,Not Successful,0,7,Not Successful
+195,Movie_195,6,222,134,55,46,2002,8.1,77.0,10,0,5,1,1818,0,1,0,92,524.01,292.01,125.87,Successful,1,24,Successful
+59,Movie_59,1,214,189,89,60,2006,8.9,64.1,106,2,1,5,1802,1,0,1,92,538.15,218.15,68.17,Successful,1,20,Successful
+265,Movie_265,1,149,129,50,50,2006,6.7,43.0,42,4,3,3,1090,0,0,1,94,587.17,396.17,207.42,Successful,1,20,Successful
+281,Movie_281,1,233,162,52,97,2011,6.2,70.1,82,0,4,2,2986,0,1,1,65,646.19,331.19,105.14,Not Successful,0,15,Not Successful
+237,Movie_237,2,153,144,95,50,2011,8.4,95.5,120,5,1,5,2484,0,1,0,44,595.54,322.54,118.15,Successful,1,15,Successful
